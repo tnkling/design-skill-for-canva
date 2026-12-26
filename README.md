@@ -29,3 +29,23 @@ If the directory already exists, check your installed copy before updating. In C
 | Independent control of individual parts | Use separate objects and verify any promised color controls. |
 
 A movable illustration can still have fixed colors. The assistant should verify each promised customization before delivery and report any checks it could not perform.
+
+## Connect Canva
+
+Use the official Canva connection offered by your assistant. Sign in to your own account and review permissions. [Canva's Model Context Protocol server](https://www.canva.dev/docs/apps/mcp/) exposes tools to supported assistants. The host determines which tools are available. This project runs no server and installs no connector. Browser access is separate and helps with placement and visual review. Follow [Canva's MCP usage policy](https://www.canva.dev/docs/apps/mcp/usage-policy/).
+
+## Try these workflows
+
+- **Editable product** — Make a buyer-editable invitation and an instruction PDF linking to a template copy. Keep the master private.
+- **Finished downloads** — Copy my existing print into A4 and US Letter. Export each as PDF Print and check page sizes. Keep the original unchanged.
+- **File organization** — Audit my Etsy folder, suggest a structure by collection and product, and show duplicates before moving anything.
+
+## Community Edition
+
+Original project materials by [tnkling](https://github.com/tnkling) are available free under [Creative Commons Attribution 4.0 International](LICENSE). You can adapt, redistribute and sell the licensed materials with attribution. When sharing them, retain applicable notices, link to the license and indicate changes. Example credit for a modified copy follows.
+
+> Adapted from [Canva Designer by tnkling](https://github.com/tnkling/canva-designer), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changes include custom workflow instructions.
+
+Future separately created Pro features may be offered under separate paid terms. No paid edition is included here. Those terms cannot withdraw the permissions already granted for this edition. See [rights and independence](DISCLAIMER.md) for design outputs and third-party materials.
+
+[Privacy](PRIVACY.md) · [Security and private reports](SECURITY.md) · [Contributing](CONTRIBUTING.md)
