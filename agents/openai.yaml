@@ -1,0 +1,4 @@
+interface:
+  display_name: "Canva Designer"
+  short_description: "Build and visually check editable Canva designs"
+  default_prompt: "Use $canva-designer to build a 5 × 7 inch Etsy invitation in Canva with watercolor artwork and editable text, then check the finished page."
