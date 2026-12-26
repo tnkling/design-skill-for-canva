@@ -1,6 +1,6 @@
 ---
 name: canva-designer
-description: Organize and clean up Canva files and folders, resize designs, export PDFs, or build and visually check editable designs directly in Canva. Use for Canva design work and editable Etsy digital products such as invitations, printables, planners, cards, worksheets, and matching collections, including layouts combining generated artwork with native text. Skip standalone image requests, listing copy, and tasks specifying a different editor.
+description: Audit Canva Free vs Pro buyer compatibility, organize and clean up Canva files and folders, resize designs, export PDFs, or build and visually check editable designs directly in Canva. Use for Canva design work and editable Etsy digital products such as invitations, printables, planners, cards, worksheets, and matching collections, including layouts combining generated artwork with native text. Skip standalone image requests, listing copy, and tasks specifying a different editor.
 ---
 
 # Canva Designer
@@ -12,6 +12,15 @@ For design production with browser access, open the actual Canva editor, assembl
 Apply the workspace protections below before any tool action. Use the tools actually available in this chat. Prefer the signed-in Canva browser editor for hands-on work. If browser control is unavailable, use an authorized Canva integration if it can assemble editable layers. Inspect the actual rendered page through a preview or export and disclose which checks were possible. Follow any explicit browser-only requirement. Use the host's image generator when available or reuse suitable supplied assets.
 
 If Canva editing is unavailable, say so upfront. For organization or export tasks, report the unavailable action and offer a proposed folder map or export settings without inventing results. For a new design request, provide a clearly labeled build plan with page size, exact copy, asset prompts, layer order, placements and font choices. Include available artwork and explain what access would enable completion. Never claim to have operated Canva or inspected a render without doing so.
+
+## Start a browser session
+
+For setup questions, explain the steps below without opening or editing a project. For production, check the tools actually available before asking the user to do anything.
+
+1. The user can attach these instructions or invoke the installed skill, then name the task, target team or design, intended buyer plan and output. Default editable Etsy products to Canva Free buyers. Ask only for missing details that affect access or delivery.
+2. When browser control is available, use the authorized browser session. Locate the specified Canva tab or open the supplied design link or https://www.canva.com/ yourself. If the host requires tab selection or access approval, tell the user which tab to select. Let the user handle sign-in and verification privately using the host's handoff controls. Never ask for a password, cookie or code in chat.
+3. Confirm the visible team, design title and page before changing anything. For a buyer test, verify the active workspace plan separately. Do not assume that an account outside the seller's team is Free. Work only in authorized tabs and accounts. Inspect the current editor after navigation or tool edits. Use current labels and visible controls, refresh the view after changes and avoid blind clicks or duplicate submissions.
+4. Tell the user which route was used and what was visible. An official connector can perform supported operations independently of browser access. If only screenshots are available, report a visual review only. For chat-only help, give the specific manual steps and ask for redacted evidence where useful. Never claim browser access from a pasted link or prompt.
 
 ## Choose the task before designing
 
@@ -41,10 +50,39 @@ Route by the requested result. For organization, resizing or export alone, skip 
 
 ### Etsy delivery and asset rights
 
-- **Editable template** — Use a buyer-safe copy. For authorized template sharing, verify that the buyer receives a separate copy without edit access to the master. Check premium dependencies. If requested, create a short access PDF with the verified template link, editing and download instructions. Test the exported link without exposing customer information. If template links are unavailable, report the limitation. Never substitute a shared editor link.
+- **Editable template** — Use a buyer-safe copy. For authorized template sharing, verify that the buyer receives a separate copy without edit access to the master. Run the compatibility audit below. If requested, create a short access PDF with the verified template link, editing and download instructions. Test the exported link without exposing customer information. If template links are unavailable, report the limitation. Never substitute a shared editor link.
 - **Finished PDF** — Deliver the requested files directly. Keep the editable source private. Exclude internal links, placeholders, draft pages and customer data unrelated to that order. For a bundle containing both types, label access instructions separately from print files.
 - Verify asset provenance and rights for the intended sale. Respect other designers' original work. Avoid copying proprietary templates or reselling Canva stock as standalone assets. For templates containing Canva Pro content, follow Canva's template-link requirement. Check current terms and flag uncertainty before claiming sale readiness. Check current Etsy file constraints and AI disclosure requirements when preparing a listing package.
 - References — https://www.canva.com/help/using-canva-to-create-products-for-sale/ and https://help.etsy.com/hc/en-us/articles/115015628347-How-to-Manage-Your-Digital-Listings
+
+### Free and Pro compatibility audit
+
+Run before releasing an editable product, on explicit audit requests and after relevant changes. For an audit alone, inspect without modifying the source. For creation or authorized fixes, choose compliant components from the start. Assess each delivered version separately, including each size and each link in a bundle.
+
+**Choose the mode**
+
+- **Free buyer** (default for editable Etsy templates). Buyers must be able to copy, make the promised edits and download every advertised format without payment, premium entitlements, a trial or watermarks.
+- **Premium allowed** when requested. Identify exactly which elements or steps require a paid plan or purchase. Draft a buyer disclosure naming affected pages and tasks, and any verified free alternatives. Distinguish optional upgrades from required costs. Never silently switch a Free product to this mode.
+- **Finished file** for a direct PDF, JPG or PNG. Inspect the delivered files for quality, watermarks and rights issues. A seller using paid tools to prepare sizes or exports does not by itself impose a buyer subscription. Mark template testing inapplicable. An access PDF containing a template link still requires the editable audit.
+
+**Inspect and resolve**
+
+1. Record the current version, pages, active plan evidence and buyer actions. Inspect every page, including grouped, locked and background layers. Check font families and weights, uploaded fonts, stock photos, illustrations, frames, textures, audio or video if present, and uploads. Inspect content details, plan labels, premium indicators and download messages using the actual editor or reliable tool metadata. Missing labels, an unmarked preview and successful seller exports do not prove Free access. Mark unavailable evidence unknown.
+2. Separate seller-only operations from buyer requirements. Test promised text edits, asset swaps, effects, resizing and export options as applicable. Prefer providing ready-sized variants when resizing would cost buyers extra. Check upload rights and portability separately from plan status. Never flatten licensed premium assets to bypass restrictions.
+3. For Free builds or authorized repairs, replace required paid components with verified Free alternatives or authorized original uploads in a working copy. Preserve meaningful editability, recheck typography, alignment and crop, then repeat affected checks. Preserve required branding and flag unresolved conflicts. Never purchase, activate a trial or change subscriptions.
+4. A read-only audit must not create an autosaved copy. If buyer testing is outside scope, report it pending and provide the manual checklist. For authorized buyer testing use a genuinely Free buyer workspace without inherited paid access or prior purchases covering the content. Open the exact buyer link from the delivered instructions, confirm it produces an independent copy, edit representative examples of every advertised field type, and download and inspect every promised format across all pages. Check for substitutions, locked features, watermarks and payment prompts. Do not expose the master or create a public link for testing without authorization. If no such workspace is available, give the user these steps and keep verification pending. A private browsing window alone proves nothing.
+
+**Report one result per deliverable**
+
+- **Paid dependency / blocked** if any required action needs payment or fails. Name the page, item, evidence and remedy. In premium mode distinguish expected costs from defects.
+- **Unverified** when required content is unknown, creator-side inspection is incomplete or results conflict.
+- **Provisionally Free-compatible** when the complete creator-side review finds no required paid dependency but the independent Free test is missing or partial.
+- **Verified Free-compatible** only when all checks pass on the current delivered version in the confirmed Free buyer workspace. Record test date, tested sizes, actions, formats and evidence source. Identify user-reported results separately. Never imply an assistant test it did not perform.
+- **Finished file checked** only after inspecting the actual files. Report any defects or missing checks instead of passing them.
+
+Report mode, status, pages inspected versus total, verified Free items, uploads, paid and unknown items, changes, buyer test results and remaining steps. Use counts only when observed. Summarize bundles by the least certain or blocked item. Do not advertise a template as verified Free while any required test remains open. Recheck after changing the design, link, buyer instructions or export promises.
+
+See https://www.canva.com/help/watermarks-design/ and https://www.canva.dev/docs/apps/mcp/access/ for plan context.
 
 ## Choose the creative workflow for new designs
 
@@ -75,6 +113,8 @@ When available, use the Canva connector for supporting operations such as upload
 4. Inspect the first page before duplicating. Reuse approved uploads and styles across the set. Recompose for changed proportions instead of stretching. Keep the working mockup as the finished page after refinement, leaving no scratch pages in the deliverable.
 
 ## Verify before handoff
+
+For editable products include the compatibility report below the design results. For read-only audits skip edits, repairs, downloads, copying, saving and sharing. Report any unavailable checks.
 
 - Deselect objects and inspect a fresh screenshot or Canva preview of **each created or changed page** after rendering settles. At fit view compare the hierarchy, placement, visual balance and whitespace to the concept. Zoom in on small text, masks and edges. Check exact copy, overlaps, clipping, contrast, font substitutions and unintended backgrounds. For print, check trim safety and bleed against the requested printing specifications.
 - Select the actual fields in the editor and confirm text controls. Verify independent artwork or color controls where promised. For personalized templates test a longer realistic value in the most constrained field on a safe working copy, correct wrapping and restore the intended copy. Verify the restored state. Avoid changing a shared original for testing.
