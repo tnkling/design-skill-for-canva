@@ -1,6 +1,6 @@
 # Privacy notice
 
-This Community Edition consists of text and configuration. It has no hosted backend, tracking code, analytics or database. Running it does not automatically send work to the project maintainer. The maintainer can see information you submit through GitHub, including your username and report contents. Public issues, commits and pull requests can be indexed or copied. Use synthetic examples. For security reports use [private reporting](SECURITY.md).
+This Community Edition includes instructions, configuration and optional local Python utilities. The measurement utilities read supplied values or the local PDF and write results to standard output. The portable prompt builder reads repository text and writes the bundled prompt. Installing dependencies contacts your configured package source. Your AI host may see tool output. It has no hosted backend, tracking code, analytics or database. Running it does not automatically send work to the project maintainer. The maintainer can see information you submit through GitHub, including your username and report contents. Public issues, commits and pull requests can be indexed or copied. Use synthetic examples. For security reports use [private reporting](SECURITY.md).
 
 ## Where work goes
 

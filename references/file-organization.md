@@ -1,0 +1,11 @@
+# Organize projects safely
+
+1. Confirm the intended workspace and folder from the request. For a broad cleanup, start with a read-only inventory. Use Canva folder tools or Projects in the browser, following pagination and subfolders within scope. Separate owned work from shared or unknown items. Report gaps in coverage. Keep the inventory private.
+2. Respect existing conventions. For Etsy, a useful path is Etsy / Collection / Product / Stage. Suggested stages are Masters, Buyer Templates, Print Layouts, Listing Images and Archive. Create only needed folders. Keep customer orders in a restricted location. Downloads on disk are separate from Canva projects.
+3. Use consistent names such as Woodland Bear — Invite — 5x7 in — Master — v02. Avoid customer identifiers. Compare IDs, page counts, dimensions, content and modification history where available. Flag likely duplicates for review. Similar names or thumbnails alone cannot establish duplication. Preserve alternate sizes, linked buyer copies and version history.
+4. For ambiguous bulk cleanups, show counts, proposed old and new paths, naming examples and exceptions. Obtain approval of the mapping before moving or renaming. Carry out an already specified and authorized mapping directly. Never infer permission to delete, trash, archive, change ownership or widen access. Leave unclear items untouched.
+5. Verify the first change and then work in small batches. Check destination visibility, item identity, name and location after each batch. Stop affected changes on permission conflicts or unexpected results. Recheck state before retries. Return a private change log with original and new paths, counts and skipped items so moves can be reversed. For inventory-only requests stop at the report.
+
+## Versions
+
+Follow an existing naming system first. Otherwise distinguish Master, Buyer Template, Print Layout, Listing Image and Proof. Inspect current version names before choosing the next number. A proof with sample details belongs outside buyer-ready files. A rename or move must preserve the identity of a linked template. Verify the original link still targets the intended design when authorized, without creating buyer copies during a read-only check. Never overwrite a released version with a draft. On reruns skip items already in the right location.

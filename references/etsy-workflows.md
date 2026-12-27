@@ -1,0 +1,14 @@
+# Prepare Etsy products
+
+- **Editable template** — Use a buyer-safe copy. For authorized template sharing, verify that the buyer receives a separate copy without edit access to the master. Use the Free and Pro audit guide. If requested, create a short access PDF with the verified template link, editing and download instructions. Test the exported link without exposing customer information. If template links are unavailable, report the limitation. Never substitute a shared editor link.
+- **Finished PDF** — Deliver the requested files directly. Keep the editable source private. Exclude internal links, placeholders, draft pages and customer data unrelated to that order. For a bundle containing both types, label access instructions separately from print files.
+- Verify asset provenance and rights for the intended sale. Respect other designers' original work. Avoid copying proprietary templates or reselling Canva stock as standalone assets. For templates containing Canva Pro content, follow Canva's template-link requirement. Check current terms and flag uncertainty before claiming sale readiness. Check current Etsy file constraints and AI disclosure requirements when preparing a listing package.
+- References — https://www.canva.com/help/using-canva-to-create-products-for-sale/ and https://help.etsy.com/hc/en-us/articles/115015628347-How-to-Manage-Your-Digital-Listings
+
+## Coordinated collections
+
+- Derive the deliverable list from the request. For an open-ended collection state a focused assortment and its rationale before proceeding. Do not expand a single product into a bundle. Distinguish stage, trim size, orientation, editable fields, export formats and buyer plan per item.
+- For a matching piece, locate the approved master by title or private reference. Inspect the actual fonts, color values, art IDs, spacing and visual hierarchy. Reuse original assets across the collection. If access is missing, identify the missing reference before promising an exact match.
+- Develop one representative layout. Adapt the other pieces by function. For example, keep an invitation easy to personalize, a raffle ticket easy to cut and write on, and a sign readable at distance. Check consistent accents and type roles across thumbnails.
+- Keep a private collection record of assets, palette, type roles, versioned sources, products, sizes and verification results. Include only requested outputs in the buyer package. Separate proof files and original masters from access instructions.
+- Check names and paths, avoid accidental duplicate versions, and verify each requested file opens. Distinguish an approved buyer template with editable sample details from a finished personalized file that must have final copy. For access instructions cover what can be edited, opening a copy, saving, exporting, actual-size printing, required plan and known limitations. Do not send, publish or widen sharing automatically.

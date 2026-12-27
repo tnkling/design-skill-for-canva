@@ -1,6 +1,6 @@
 # Security policy
 
-The current Community Edition on main is the supported version. Its safeguards are instructions an assistant can misinterpret. Review permissions and consequential actions yourself.
+The current Community Edition on main is the supported version. Assistant safeguards are instructions an assistant can misinterpret. Keep the optional PDF reader updated, process only authorized documents and use an isolated environment for untrusted files. The measurement scripts need no account tokens or network access. Review permissions and consequential actions yourself.
 
 ## Report privately
 

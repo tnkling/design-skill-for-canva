@@ -1,4 +1,4 @@
 interface:
-  display_name: "Canva Designer"
-  short_description: "Design, organize, resize and export Canva projects"
-  default_prompt: "Use $canva-designer to build a 5 × 7 inch Etsy invitation in Canva with watercolor artwork and editable text, then check the finished page."
+  display_name: "Design Skill for Canva"
+  short_description: "Design, size, audit and organize projects in Canva"
+  default_prompt: "Use $canva-designer to create an editable Etsy product in Canva, choose dimensions for its intended use and check the buyer experience."
