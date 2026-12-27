@@ -1,6 +1,6 @@
 # Design Skill for Canva
 
-**Community Edition v2.1.0** · Independent project · [Portable instructions](design-skill-for-canva.txt) · [Privacy](PRIVACY.md) · [License](LICENSE)
+**Community Edition v3.0.0** · Independent project · [Portable instructions](design-skill-for-canva.txt) · [Privacy](PRIVACY.md) · [License](LICENSE)
 
 Give an AI assistant instructions for building editable Canva designs, from Etsy invitations and printable planners to social graphics and matching collections. The assistant chooses how to split the artwork into layers, keeps customizable copy in native Canva text boxes, and checks the rendered pages when it has access.
 
@@ -8,7 +8,37 @@ Give an AI assistant instructions for building editable Canva designs, from Etsy
 
 > Use $design-skill-for-canva to create a coordinated welcome sign and raffle ticket for a US baby shower. Pick a size for each, reuse my uploaded illustration, and make each personalization field editable. Check the print resolution and tell me what still needs a Free buyer test.
 
-## What changed in 2.1
+## What changed in 3.0
+
+**Start fresh unless the brief calls for reuse.** One set of 30 Christmas tags can share an alphabet, a sprig of holly and a layout. The next poster starts from its own brief. You can also point to one detail in a previous design or explicitly save selected assets to a private catalog. No signup or shared component library is required. See [how reuse works](references/reuse.md).
+
+> Make 30 Christmas name tags from my CSV. Use one original stitched alphabet for this order only. Preserve repeated names. Show me the longest and shortest names, then check the full batch and prepare US Letter sheets at actual size.
+
+| What you want | How the skill handles it |
+| --- | --- |
+| Illustrated names | [Extract artwork](references/lettering.md) from transparent sheets. Compose PNG words or place separate letters. Use native text when buyers need to type. A separate experimental tool traces an original silhouette into a single-color TrueType font. |
+| Personalized sets | [Check CSV rows, preserve duplicates and fit the names](references/batch-and-planners.md). For fixed print files, fill one blank field and arrange cut-size pages on larger sheets without scaling. |
+| Decorative details | [Create matching components](references/art-studio.md), SVG repeats and scalloped outlines. Check seams, crop edges and editability. |
+| Clickable planners | [Map visible tabs to pages](references/batch-and-planners.md#navigable-planners) and verify PDF destinations. |
+| Polls, RSVPs and activities | [Choose a native form or Canva Code](references/interactive.md). Try ten offline activities, including a quiz, a [matching game](references/games.md), a timer and a calculator. Shared results require a live setup and a separate test. |
+| Product previews | [Review exact artwork](references/showcase.md) in print and phone mockups, timed slides and a responsive event page. Check final motion and site behavior in Canva. |
+
+The optional scripts run locally. They cannot edit an account, install a font in Canva or publish a website. Live work uses the connected assistant's available tools and your authorized session. Check [buyer access](references/free-pro-audit.md) on the delivered product before advertising Free compatibility.
+
+### Try the activities without a Canva account
+
+From the skill folder, run these commands in a macOS or Linux shell with Python 3.10 or newer. They use the standard library and fictional data.
+
+```sh
+JOB="$(mktemp -d)"
+python3 scripts/components.py inventory examples/names.csv --upper
+python3 scripts/experience.py examples/party.json "$JOB/party"
+printf '%s\n' "$JOB/party/preview.html" "$JOB/party/canva-brief.md"
+```
+
+Open the printed HTML path in a browser. The poll counts taps on one screen and the RSVP sends nothing. Switch activities to reset. Edit a private copy of [the activity data](examples/party.json) to try another theme or a single card. The build brief explains which controls to set up and test in Canva. Keep client files outside the skill folder. For image, font and PDF processing follow the [dependency setup](#optional-local-print-checks).
+
+## Production workflow
 
 The skill focuses on production in Canva. It works with your authorized editor and official connector. Keep general product research in your planning workflow. See the [change history](CHANGELOG.md).
 
@@ -83,7 +113,7 @@ Editable Etsy templates default to Free buyers. This is a guided audit using ava
 
 ## Use as a skill
 
-For assistants that load SKILL.md, place this repository in a skill directory named `design-skill-for-canva`. Keep the references and scripts alongside SKILL.md. For a fresh Codex installation with the default skills path, run
+For assistants that load SKILL.md, place this repository in a skill directory named `design-skill-for-canva`. Keep references, examples, assets, scripts and requirements.txt alongside SKILL.md. For a fresh Codex installation with the default skills path, run
 
 ```sh
 git clone https://github.com/tnkling/design-skill-for-canva.git ~/.codex/skills/design-skill-for-canva
@@ -105,12 +135,12 @@ python3 scripts/check-resolution.py --size 1080 1920 --unit px --pixels 1080 192
 
 The second example fills a 16 × 20 inch frame after cropping. It reports 225 PPI and flags the shortfall. Change the target for your printer or use case. The tool cannot recover detail from upscaled artwork.
 
-For optional inspection of an actual export, install the optional dependencies in an isolated environment. On macOS or Linux, for example,
+For artwork, font and PDF tools, install the optional dependencies in an isolated environment. Use its Python executable for the guide commands. On macOS or Linux, for example,
 
 ```sh
-python3 -m venv ~/.cache/design-skill-for-canva-v2
-~/.cache/design-skill-for-canva-v2/bin/python -m pip install -r requirements.txt
-~/.cache/design-skill-for-canva-v2/bin/python scripts/validate-pdf.py proof.pdf --size 8.5 11 --unit in --pages 1 --ppi 300
+python3 -m venv ~/.cache/design-skill-for-canva-v3
+~/.cache/design-skill-for-canva-v3/bin/python -m pip install -r requirements.txt
+~/.cache/design-skill-for-canva-v3/bin/python scripts/validate-pdf.py proof.pdf --size 8.5 11 --unit in --pages 1 --ppi 300
 ```
 
 Use the path to your own exported file and intended trim. Results are JSON. Exit code 0 means the requested measurements passed, 1 flags items for review and 2 indicates an input or inspection problem. Page size checks allow half a PDF point of rounding. The reader may fall back to the page boundary when there is no explicit trim box. It assumes conventional 72-unit inches and reports raster placements, including ones that might be masked. Review unusual page scales, printer marks, cropping, font appearance, editable layers and buyer permissions separately. No script can certify a template from a PDF alone.

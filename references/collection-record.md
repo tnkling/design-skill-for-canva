@@ -1,6 +1,6 @@
 # Collection memory and batch recovery
 
-Use a private local project folder outside the installed skill, source repository, public links and buyer downloads. Reuse an existing authorized record instead of silently resetting it. Never save credentials, signed URLs, private buyer details or external copies of MCP Brand Kits. Record only authorized references. Without persistent storage, provide a redacted owner-only checkpoint for the next session and explain that it must be supplied again.
+Use a private local project folder outside the installed skill, source repository, public links and buyer downloads. Only resume the same job or an explicitly requested reference. Keep new briefs separate. A checkpoint is not a reusable asset library. Never save credentials, signed URLs, private buyer details or external copies of MCP Brand Kits. Record only authorized references. Without persistent storage, provide a redacted owner-only checkpoint for the next session and explain that it must be supplied again.
 
 For a collection or interrupted batch, copy examples/collection.json to a private working file. Replace sample content. Each requested product × size × output gets a unique ID. Store collection, version, workspace, buyer plan, palette by role, font roles and assets with stable references, provenance and approved uses. Record placements with the actual frame including any bleed in the item's units. Mark rights confirmed only with supporting evidence. Keep prior approved files and versions. Example for chat-only hosts:
 

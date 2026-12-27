@@ -1,6 +1,6 @@
 # Plan and reuse artwork
 
-- Search the approved project or supplied references for usable originals first. For a matching set reuse exact approved assets. Check rights, intrinsic pixel dimensions, intended placement size and required crop before generating new work. For printed art use the sizing guide.
+- Follow the chosen reuse mode. For fresh designs use only current supplied inputs and create new supporting assets. For a matching set reuse exact approved assets. Check rights, intrinsic pixel dimensions, intended placement size and required crop before generating new work. For printed art use the sizing guide.
 - Prepare an asset brief with subject, pose, palette, light, medium, aspect ratio, orientation, negative space, texture, clear edges and intended position. Keep buyer-editable wording out of generated images. Omit customer information. Use the host's image generator with authorized inputs only.
 - For a cutout, request real transparency and a complete silhouette with padding. Inspect against light and dark surfaces for halos or a baked checkerboard. For a continuous scene, specify quiet areas proportional to actual text blocks. Check contrast, edge crops, anatomy, unwanted lettering and visible artifacts at final scale.
 - Keep naturally overlapping objects together unless the buyer needs independent control. Prefer native Canva shapes and graphics with tested color controls for recolorable components. A generated PNG alone cannot promise separate color editing.

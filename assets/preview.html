@@ -1,0 +1,473 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'"
+    />
+    <title>Activity preview</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: var(--ink);
+        font:
+          16px/1.5 system-ui,
+          sans-serif;
+        color: var(--ink);
+      }
+      main {
+        width: min(1080px, 95vw);
+        margin: 5vh auto;
+      }
+      header {
+        color: var(--paper);
+        padding: 14px 2% 26px;
+      }
+      header p {
+        margin: 6px 0;
+      }
+      h1,
+      h2 {
+        font:
+          normal clamp(35px, 5.8vw, 74px)/1.08 Georgia,
+          serif;
+        letter-spacing: -0.04em;
+        margin: 0.2em 0;
+      }
+      h2 {
+        font-size: clamp(32px, 4vw, 48px);
+        margin-bottom: 0.6em;
+        max-width: 20ch;
+      }
+      small {
+        font: bold 12px/1.5 system-ui;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+      }
+      #board {
+        display: grid;
+        grid-template-columns: 200px 1fr;
+        background: var(--paper);
+        border-radius: 20px;
+        overflow: hidden;
+      }
+      nav {
+        padding: 18px;
+        background: #0000000a;
+        display: flex;
+        flex-direction: column;
+        gap: 2px;
+      }
+      article {
+        min-width: 0;
+        padding: clamp(20px, 5vw, 55px);
+        min-height: 460px;
+        overflow-wrap: anywhere;
+      }
+      button,
+      input {
+        font: inherit;
+        color: inherit;
+        padding: 12px 16px;
+        border-radius: 10px;
+        border: 1px solid color-mix(in srgb, var(--ink) 28%, transparent);
+        background: transparent;
+      }
+      button {
+        cursor: pointer;
+        min-height: 46px;
+        transition: background-color 0.18s ease;
+      }
+      button:hover {
+        background: #0001;
+      }
+      button:focus-visible,
+      input:focus-visible {
+        outline: 3px solid var(--accent);
+        outline-offset: 2px;
+      }
+      button:disabled {
+        cursor: default;
+      }
+      nav button {
+        border: 0;
+        text-align: left;
+        font-size: 15px;
+        text-transform: capitalize;
+      }
+      button[aria-current="true"],
+      .active {
+        background: var(--ink);
+        color: var(--paper);
+      }
+      #stage {
+        display: grid;
+        gap: 10px;
+      }
+      #stage button {
+        text-align: left;
+        overflow-wrap: anywhere;
+      }
+      #reset {
+        color: var(--accent);
+        font-size: 14px;
+        border: 0;
+        text-decoration: underline;
+        padding-left: 0;
+      }
+      #message {
+        font-weight: 600;
+        color: var(--accent);
+        margin: 18px 0 0;
+        min-height: 26px;
+      }
+      #stage p {
+        margin: 0 0 5px;
+      }
+      #stage strong {
+        font:
+          normal clamp(30px, 4.5vw, 52px) Georgia,
+          serif;
+        color: var(--accent);
+        margin: 8px 0 14px;
+        font-variant-numeric: tabular-nums;
+      }
+      #stage.memory {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+      #stage.memory button {
+        text-align: center;
+        padding: 10px 3px;
+        font-size: 15px;
+        min-height: 62px;
+      }
+      label {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+      }
+      input {
+        width: 44%;
+      }
+      footer {
+        padding: 16px;
+        color: var(--paper);
+        font-size: 14px;
+      }
+      @media (max-width: 720px) {
+        #board {
+          display: block;
+        }
+        nav {
+          flex-direction: row;
+          overflow: auto;
+          padding: 10px;
+        }
+        nav button {
+          white-space: nowrap;
+        }
+        article {
+          min-height: 0;
+        }
+        main {
+          margin-top: 15px;
+        }
+        #stage.memory {
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        button {
+          transition: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <small>✳ &nbsp; Offline preview</small>
+        <h1></h1>
+        <p></p>
+      </header>
+      <div id="board">
+        <nav aria-label="Activities"></nav>
+        <article>
+          <small id="counter"></small>
+          <h2></h2>
+          <div id="stage"></div>
+          <p id="message" role="status"></p>
+          <button id="reset">Start again</button>
+        </article>
+      </div>
+      <footer>
+        On this device only. Switching activities or closing the page clears the
+        current round. No responses are sent.
+      </footer>
+    </main>
+    <script>
+      "use strict";
+      const spec = __OFFLINE_CONFIG__;
+      const get = (s) => document.querySelector(s),
+        board = get("#stage"),
+        note = get("#message"),
+        nav = get("nav");
+      for (const k of ["ink", "paper", "accent"])
+        document.documentElement.style.setProperty("--" + k, spec[k]);
+      document.title = get("h1").textContent = spec.title;
+      get("header p").textContent = spec.intro;
+      function add(tag, text, parent = board) {
+        const n = document.createElement(tag);
+        n.textContent = text;
+        parent.append(n);
+        return n;
+      }
+      function button(text, fn, parent) {
+        const n = add("button", text, parent);
+        n.onclick = () => fn(n);
+        return n;
+      }
+      function mix(a) {
+        const list = [...a];
+        for (let i = list.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [list[i], list[j]] = [list[j], list[i]];
+        }
+        return list;
+      }
+      let clock, delay;
+      function start(index) {
+        clearInterval(clock);
+        clearTimeout(delay);
+        const c = spec.cards[index],
+          items = c.choices,
+          mode = c.type;
+        [...nav.children].forEach((btn, i) =>
+          btn.setAttribute("aria-current", String(i === index)),
+        );
+        get("#counter").textContent =
+          "Activity " + (index + 1) + " / " + spec.cards.length;
+        get("h2").textContent = c.title;
+        board.replaceChildren();
+        note.textContent = "";
+        board.className = "";
+        get("#reset").onclick = () => start(index);
+        if (mode === "poll") {
+          const counts = items.map(() => 0);
+          let total = 0;
+          add("p", "One tap adds one vote on this screen.");
+          const buttons = items.map((s, i) =>
+            button(s + " · 0", () => {
+              counts[i]++;
+              total++;
+              buttons.forEach(
+                (b, j) =>
+                  (b.textContent =
+                    items[j] +
+                    " · " +
+                    counts[j] +
+                    "  (" +
+                    Math.round((counts[j] * 100) / total) +
+                    "%)"),
+              );
+              note.textContent = "Total votes · " + total;
+            }),
+          );
+        } else if (mode === "rsvp") {
+          add(
+            "p",
+            "Practice selection only. This preview does not register attendance.",
+          );
+          items.forEach((s) =>
+            button(s, (b) => {
+              for (const v of board.querySelectorAll("button")) {
+                v.classList.toggle("active", v === b);
+                v.setAttribute("aria-pressed", String(v === b));
+              }
+              note.textContent = s + " — preview only";
+            }),
+          );
+        } else if (mode === "quiz") {
+          let pos = 0,
+            score = 0;
+          function ask() {
+            board.replaceChildren();
+            note.textContent = "";
+            const q = c.questions[pos];
+            if (!q) {
+              add("strong", score + " / " + pos);
+              note.textContent = "Round complete";
+              return;
+            }
+            add("p", q.ask);
+            q.choices.forEach((s, i) =>
+              button(s, (b) => {
+                for (const choice of board.querySelectorAll("button"))
+                  choice.disabled = true;
+                b.className = "active";
+                if (q.answer === i) score++;
+                note.textContent =
+                  q.answer === i
+                    ? "Correct!"
+                    : "Answer · " + q.choices[q.answer];
+                pos++;
+                button(
+                  pos === c.questions.length ? "See score" : "Next question",
+                  ask,
+                ).focus();
+              }),
+            );
+          }
+          ask();
+        } else if (mode === "picker") {
+          const bag = mix(items),
+            output = add("strong", "Ready?");
+          button("Draw", (b) => {
+            output.textContent = bag.pop();
+            b.disabled = !bag.length;
+            note.textContent = bag.length + " left";
+          });
+        } else if (mode === "memory") {
+          let first = null,
+            busy = false,
+            moves = 0,
+            pairs = 0;
+          board.className = "memory";
+          mix([...items, ...items]).forEach((s, i) =>
+            button(String(i + 1), (b) => {
+              if (busy || b.disabled) return;
+              b.textContent = s;
+              b.disabled = true;
+              b.className = "active";
+              if (!first) {
+                first = b;
+                return;
+              }
+              moves++;
+              const prev = first;
+              first = null;
+              if (prev.textContent === s) {
+                pairs++;
+              } else {
+                busy = true;
+                delay = setTimeout(() => {
+                  for (const node of [prev, b]) {
+                    node.textContent = String(
+                      [...board.children].indexOf(node) + 1,
+                    );
+                    node.disabled = false;
+                    node.className = "";
+                  }
+                  busy = false;
+                }, 850);
+              }
+              note.textContent =
+                (pairs === items.length
+                  ? "All matched! "
+                  : pairs + (pairs === 1 ? " pair · " : " pairs · ")) +
+                moves +
+                (moves === 1 ? " move" : " moves");
+            }),
+          );
+        } else if (mode === "checklist" || mode === "reveal") {
+          const open = new Set();
+          items.forEach((s, i) =>
+            button(mode === "reveal" ? "Open " + (i + 1) : s, (b) => {
+              if (open.has(i)) open.delete(i);
+              else open.add(i);
+              b.classList.toggle("active", open.has(i));
+              b.setAttribute("aria-pressed", String(open.has(i)));
+              if (mode === "reveal") {
+                b.textContent = s;
+                b.disabled = true;
+              }
+              note.textContent = open.size + " / " + items.length;
+            }),
+          );
+        } else if (mode === "calculator") {
+          const fields = [
+            ["Guests", c.people],
+            ["Per guest", c.each],
+          ].map(([s, v]) => {
+            const n = add("input", "", add("label", s));
+            n.type = "number";
+            n.min = 0;
+            n.max = 10000;
+            n.value = v;
+            n.oninput = update;
+            return n;
+          });
+          const output = add("strong", "");
+          output.setAttribute("aria-live", "polite");
+          function update() {
+            const [a, b] = fields.map((n) => n.valueAsNumber);
+            output.textContent = [a, b].every(
+              (v) => Number.isInteger(v) && v >= 0 && v <= 10000,
+            )
+              ? a * b + " " + c.what
+              : "Enter whole numbers from 0 to 10000";
+          }
+          update();
+        } else if (mode === "timer" || mode === "countdown") {
+          const output = add("strong", ""),
+            fixed = mode === "countdown";
+          let left = c.seconds * 1000,
+            end = fixed ? Date.parse(c.date) : 0,
+            toggle;
+          function show() {
+            if (fixed || end) left = Math.max(0, end - Date.now());
+            const n = Math.ceil(left / 1000);
+            output.textContent =
+              (n >= 86400 ? Math.floor(n / 86400) + "d " : "") +
+              [Math.floor(n / 3600) % 24, Math.floor(n / 60) % 60, n % 60]
+                .map((x) => String(x).padStart(2, "0"))
+                .join(":");
+            if (!n) {
+              clearInterval(clock);
+              if (toggle) toggle.disabled = true;
+              note.textContent = fixed ? "The event has started" : "Time’s up!";
+            }
+          }
+          if (fixed) {
+            add("p", new Date(end).toLocaleString());
+            clock = setInterval(show, 250);
+          } else
+            toggle = button("Start", (b) => {
+              if (!end) {
+                end = Date.now() + left;
+                clock = setInterval(show, 150);
+                b.textContent = "Pause";
+              } else {
+                show();
+                clearInterval(clock);
+                end = 0;
+                b.textContent = "Resume";
+              }
+            });
+          show();
+        }
+      }
+      spec.cards.forEach((c, i) =>
+        button(
+          c.label ||
+            {
+              rsvp: "RSVP",
+              memory: "Match pairs",
+              picker: "Draw",
+              countdown: "Countdown",
+            }[c.type] ||
+            c.type,
+          () => start(i),
+          nav,
+        ),
+      );
+      start(0);
+    </script>
+  </body>
+</html>

@@ -1,5 +1,14 @@
 # Change history
 
+## 3.0.0
+
+- Start new work fresh. Reuse within a job, follow a specific reference or maintain an optional private index on request.
+- Add illustrated lettering, original display font proofs, SVG patterns, component extraction and CSV batch production. Preserve repeated names and reject empty records.
+- Personalize fixed PDFs, lay out print sheets at actual size and verify internal planner destinations.
+- Add ten configurable offline activities with Canva build briefs. Cover native forms, shared results, Canva Code, games, event sites, motion and product mockups.
+- Update the portable edition, privacy guidance and automated checks. Keep the same skill name and official Canva connection.
+- When upgrading, replace the whole skill folder including assets. Refresh optional dependencies for image, font and PDF work. Existing project records do not become library entries.
+
 ## 2.1.0
 
 - Rename the GitHub repository and command to `design-skill-for-canva`. See [upgrade instructions](README.md#use-as-a-skill).

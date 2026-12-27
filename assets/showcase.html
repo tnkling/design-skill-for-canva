@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; form-action 'none'; base-uri 'none'"
+    />
+    <title>@@TITLE@@</title>
+    <style>
+      body {
+        font: 16px/1.5 system-ui;
+        background: #eee9df;
+        color: #273b30;
+        margin: 0;
+      }
+      main {
+        width: min(92%, 1050px);
+        margin: 4vh auto;
+        text-align: center;
+      }
+      h1 {
+        font:
+          normal clamp(26px, 4vw, 52px) Georgia,
+          serif;
+        letter-spacing: -0.025em;
+      }
+      section {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 24px;
+      }
+      figure {
+        margin: 0;
+        max-width: min(82vw, 460px);
+        box-shadow: 5px 15px 30px #40321533;
+      }
+      img {
+        display: block;
+        width: 100%;
+        max-height: 72vh;
+        object-fit: contain;
+        background: white;
+      }
+      .print figure {
+        padding: 7px;
+        background: white;
+        max-width: min(75vw, 310px);
+        transform: rotate(-2deg);
+        margin: 12px;
+      }
+      .print figure:nth-child(even) {
+        transform: rotate(2deg);
+      }
+      .phone figure {
+        padding: 10px 7px;
+        border-radius: 30px;
+        background: #222;
+        max-width: 265px;
+      }
+      .phone img {
+        border-radius: 22px;
+      }
+      .site section {
+        display: grid;
+        gap: 14px;
+      }
+      .site figure {
+        box-shadow: none;
+      }
+      details {
+        margin: 14px auto;
+        padding: 10px 0;
+        border-top: 1px solid #0003;
+        max-width: 460px;
+        text-align: left;
+      }
+      summary,
+      button {
+        cursor: pointer;
+      }
+      summary {
+        font-weight: 600;
+      }
+      button {
+        padding: 10px 20px;
+        margin: 3px;
+        color: white;
+        background: #273b30;
+        border-radius: 40px;
+        border: 0;
+        font: inherit;
+      }
+      .motion figure {
+        animation: enter 0.55s ease-out;
+      }
+      @keyframes enter {
+        from {
+          opacity: 0;
+          translate: 0 12px;
+        }
+        to {
+          opacity: 1;
+          translate: 0 0;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .motion figure {
+          animation: none;
+        }
+      }
+    </style>
+  </head>
+  <body class="@@MODE@@">
+    <main>
+      <h1>@@TITLE@@</h1>
+      <section>@@ART@@</section>
+      <div id="controls" hidden>
+        <p aria-live="polite"></p>
+        <button id="back">Previous</button><button id="play">Play</button
+        ><button id="next">Next</button>
+      </div>
+      @@CARDS@@
+      <p><small>Offline proof · @@MODE@@</small></p>
+    </main>
+    <script>
+      if (document.body.className === "motion") {
+        const frames = [...document.querySelectorAll("figure")],
+          by = (id) => document.getElementById(id);
+        let at = 0,
+          job = null;
+        const play = by("play");
+        function stop() {
+          clearInterval(job);
+          job = null;
+          play.textContent = "Play";
+        }
+        function show(index) {
+          at = (index + frames.length) % frames.length;
+          frames.forEach((f, i) => (f.hidden = i !== at));
+          document.querySelector("#controls p").textContent =
+            at + 1 + " / " + frames.length;
+        }
+        by("back").onclick = () => {
+          stop();
+          show(at - 1);
+        };
+        by("next").onclick = () => {
+          stop();
+          show(at + 1);
+        };
+        play.onclick = () => {
+          if (job) {
+            stop();
+            return;
+          }
+          play.textContent = "Pause";
+          if (at === frames.length - 1) show(0);
+          job = setInterval(
+            () => (at === frames.length - 1 ? stop() : show(at + 1)),
+            Number("@@SECONDS@@") * 1000,
+          );
+        };
+        by("controls").hidden = false;
+        show(0);
+      }
+    </script>
+  </body>
+</html>

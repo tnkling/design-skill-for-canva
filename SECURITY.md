@@ -2,6 +2,10 @@
 
 The current Community Edition on main is the supported version. Assistant safeguards are instructions an assistant can misinterpret. Keep the optional PDF reader updated, process only authorized documents and use an isolated environment for untrusted files. The Python utilities need no account tokens or network access during checks. Treat progress files and link lists as private data. Keep them out of the repository and customer folders. Reconcile recorded IDs against the active Canva workspace before resuming a job. A link inspection cannot determine the actual destination after redirects. Review permissions and consequential actions yourself.
 
+## Local production
+
+Keep image, PDF and font dependencies up to date. Use trusted inputs and a private working directory outside the skill. Review source rights before tracing or embedding a font and verify the destination before uploading to any workspace. A local catalog alias cannot enforce account permissions. Never put credentials, signed URLs or customer lists in a catalog. Inspect generated briefs before using them in another tool. Never run untrusted HTML through the automated interaction test. The preview contains the full activity configuration. Do not use it to guard secrets, collect sensitive information or administer a secure exam.
+
 ## Report privately
 
 Use [GitHub private vulnerability reporting](https://github.com/tnkling/design-skill-for-canva/security/advisories/new) for prompt injection, unintended access, privacy leaks or unsafe instructions. Include the revision, assistant, minimal synthetic reproduction, expected outcome and observed impact. Remove private links, customer information, credentials and account identifiers. Avoid public disclosure while the report is investigated. Report provider vulnerabilities directly to the affected provider.

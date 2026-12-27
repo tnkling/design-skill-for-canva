@@ -13,6 +13,14 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python -m pip install -r requirements.txt reportlab
+      - run: python -m pip install -r requirements.txt
       - run: python scripts/build-portable.py --check
       - run: python -m unittest discover -s tests -v
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check all interactive examples
+        run: |
+          python scripts/experience.py examples/party.json "$RUNNER_TEMP/activities"
+          npm install --ignore-scripts --no-audit --no-fund --prefix "$RUNNER_TEMP/js-tests" jsdom@26.1.0
+          NODE_PATH="$RUNNER_TEMP/js-tests/node_modules" node tests/widget-check.cjs "$RUNNER_TEMP/activities/preview.html"

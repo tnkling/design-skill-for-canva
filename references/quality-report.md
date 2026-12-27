@@ -1,6 +1,6 @@
 # Verify and hand off
 
-Match the checks to the brief. A read-only scope always prevents changes, downloads, buyer copies and link creation. Report unchecked items. For organization alone return the change log or proposed mapping. For a single design use a short summary. Use a table for bundles or many problems. Omit irrelevant rows.
+Match the checks to the brief. A read-only scope always prevents changes, downloads, buyer copies and link creation. Report unchecked items. For organization alone return the change log or proposed mapping. For a single design use a short summary. State the reuse mode for new work, the delivery behavior and what was actually tested. Distinguish local demos from live Canva operations. Use a table for bundles or many problems. Omit irrelevant rows.
 
 | Check | Evidence to include |
 | --- | --- |

@@ -1,6 +1,6 @@
 # Art direction and visual critique
 
-Read the brief for audience, occasion, output, existing style and buyer changes. Before making artwork, choose a concise direction covering focal point, visual mood, palette roles, type roles and the shape of the available space. Use an existing approved design as the anchor when available. No additional approval round is needed unless requested or a real decision blocks progress.
+Read the brief for audience, occasion, output, existing style and buyer changes. Before making artwork, choose a concise direction covering focal point, visual mood, palette roles, type roles and the shape of the available space. Use an existing approved design as the anchor only for an intentional match. No additional approval round is needed unless requested or a real decision blocks progress.
 
 ## Compose at final size
 

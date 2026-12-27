@@ -9,9 +9,18 @@ Submit only material you have the right to share under [CC BY 4.0](LICENSE). By 
 Run in a disposable Python 3.10+ environment. ReportLab is used to create synthetic fixtures. The quality checks use Pillow and pypdf.
 
 ```sh
-python3 -m pip install -r requirements.txt reportlab
+python3 -m pip install -r requirements.txt
 python3 scripts/build-portable.py --check
 python3 -m unittest discover -s tests -v
+```
+
+For the interaction checks use Node 22 and the bundled synthetic fixture only.
+
+```sh
+JOB="$(mktemp -d)"
+python3 scripts/experience.py examples/party.json "$JOB/activities"
+npm install --ignore-scripts --no-audit --no-fund --prefix "$JOB/js-tests" jsdom@26.1.0
+NODE_PATH="$JOB/js-tests/node_modules" node tests/widget-check.cjs "$JOB/activities/preview.html"
 ```
 
 For routing changes, dry-run a narrow edit of an existing A5 page, a new multi-size collection, a digital-only export and a read-only audit without Free access. Check that no extra variants or unauthorized copies are created and that buyer status reflects the evidence.

@@ -1,6 +1,6 @@
 # Design Skill for Canva
 
-Community Edition 2.1.0 · Independent project by tnkling · https://github.com/tnkling/design-skill-for-canva · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Community Edition 3.0.0 · Independent project by tnkling · https://github.com/tnkling/design-skill-for-canva · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
 
 ## Start with the user's outcome
 
@@ -17,7 +17,9 @@ Preserve the requested scope. For narrow repairs change only the affected materi
 
 ## Production sequence
 
-For Canva creation or release, run Preflight first. For a series, repeat job or interrupted run use the Collection record to plan, checkpoint and reconcile each requested output. For a single straightforward edit avoid extra records or unrelated checks. Use Automated checks on available proofs, geometry and packages. Use manual equivalents if tools are unavailable. Keep owner-only evidence out of buyer materials.
+**Fresh by default.** Infer the reuse mode from intent. Use project-only components across a coordinated batch. Consult a past design only on reference or continuity requests. Save to a library only when the user opts in. An unrelated design gets a fresh direction. Never force a permanent catalog, stylistic lock-in or automatic public contributions.
+
+For Canva creation or release, run Preflight first. For a series or interrupted run use a private job-specific Collection record to plan, checkpoint and reconcile each requested output. For a single straightforward edit avoid extra records or unrelated checks. Use Automated checks on available proofs, geometry and packages. Use manual equivalents if tools are unavailable. Keep owner-only evidence out of buyer materials.
 
 ## Route the work
 
@@ -31,11 +33,47 @@ Read only relevant guides, including their applicable checks. In the portable pr
 - Etsy workflows for product families, rights and buyer packaging. Free and Pro audit for editable products, plan compatibility requests and buyer verification. Default editable Etsy items to Free buyers.
 - Quality report before handing off any production work. For resize or export only skip creative development and keep source content intact.
 
+## Specialized production
+
+- Illustrated letters and fonts covers transparent sheets, character extraction, original display font proofs and lettering assembly. Art studio covers component sheets, vector repeats, borders and advanced composition.
+- Personalization and planners covers CSV batches, print sheets and clickable navigation. For 30 named tags use project-only art, preserve duplicate rows, make one proof, inspect all outputs and keep customer data outside the library.
+- Interactive experiences covers native forms, polls, quizzes and Canva Code. Original games covers player rules and testing. Websites, motion and mockups covers native production and separate offline previews.
+
+When using local tools, resolve scripts and examples from this skill. Set JOB to a private working directory outside this skill and buyer files. Use new output subfolders. For optional media tools use the user's configured Python environment. On macOS and Linux check for ~/.cache/design-skill-for-canva-v3/bin/python and use it in place of python3 when present. Without scripts, use the guide procedures and report manual or unverified steps. Never send private records or untrusted prompts to an external model. Keep dependencies optional for ordinary Canva work.
+
 ## Completion
 
-Compare the intended design, the actual Canva render and any requested export. Correct defects within scope and recheck affected outputs. Verify saved state. Return the private editor link to the owner when available, separate buyer links only when authorized, and a concise evidence-based report. State what is editable, what stays together and exactly which checks remain open. Never imply a Free buyer test, independent field editing, commercial rights, print quality or successful delivery without supporting evidence.
+Classify outputs as native editable, movable graphic, custom font, linked document, interactive experience, offline proof or fixed file. Identify which controls survive the actual delivery format. Compare the intended design, the actual Canva render and any requested export. Correct defects within scope and recheck affected outputs. Verify saved state. Return the private editor link to the owner when available, separate buyer links only when authorized, and a concise evidence-based report. State what is editable, what stays together and exactly which checks remain open. Never imply a Free buyer test, independent field editing, commercial rights, print quality or successful delivery without supporting evidence.
 
 All guides are included below. Use the relevant sections directly. The optional Python utilities are separate. If unavailable, use the formulas and actual tool evidence. Never assume scripts or editor access.
+
+# Choose how much to reuse
+
+Use the narrowest scope that satisfies the brief. Never require a catalog, stable artistic identity, subscription or sign-in to the project. The user's Canva permissions still apply.
+
+| Request | Mode | What to do |
+| --- | --- | --- |
+| New invitation, no continuity requested | Fresh | Start from the brief and assets explicitly supplied for this request. Ignore prior styles and libraries. |
+| 30 names, a coordinated suite or “keep these colors” | Project | Use the same approved components within this batch. Keep unrelated future jobs independent. |
+| “Use my previous fox but make the rest modern” | Reference | Locate only that authorized source. Extract or reuse the fox in Canva, then create a new treatment for the rest. |
+| “Save this alphabet for later” or “use my saved alphabet” | Library | Read or save selected entries in the specified private catalog. Only touch an explicitly authorized team folder. |
+
+A direct request for variation overrides default consistency. Preserve the requested invariants and assign variations deliberately, e.g. three interchangeable corners in round-robin order. Reuse does not imply continuing a previous color scheme. Never auto-promote temporary assets. Project records help recovery and do not create a permanent library. Explain that completed uploads or saved designs can persist in the user's workspace. Never purge them automatically.
+
+## Optional catalog
+
+Use the user's local private folder or a Canva folder under their control. Store portable references, not copies of brand assets, credentials, signed URLs, direct customer data or local paths in public files. Confirm live permissions and actual asset identity before reuse. Workspace aliases are a guard against mistakes, not authentication. Never search all accounts to find a missing component. Use one writer per catalog.
+
+Example commands run from the skill directory with the user's private path in CATALOG. Replace examples with verified IDs or local aliases. Create a catalog only on opt-in. Forget removes one index entry only and needs explicit instruction.
+
+```sh
+python3 scripts/library.py "$CATALOG" --workspace myshop init
+python3 scripts/library.py "$CATALOG" --workspace myshop save holiday-v1 --kind alphabet --ref asset-alias --tags gingham red
+python3 scripts/library.py "$CATALOG" --workspace myshop find gingham --details
+python3 scripts/library.py "$CATALOG" --workspace myshop forget holiday-v1
+```
+
+Without local tools, use the equivalent private table of workspace, key, kind, reference, tags and rights status. Only publish intentionally contributed generic examples with explicit redistribution rights. The sample configurations in this project contain fictional content. Never collect users' projects centrally.
 
 # Preflight before generating art or creating designs
 
@@ -51,7 +89,7 @@ Example for a 4 × 6 inch invitation with a full-bleed background at 300 PPI and
 
 # Collection memory and batch recovery
 
-Use a private local project folder outside the installed skill, source repository, public links and buyer downloads. Reuse an existing authorized record instead of silently resetting it. Never save credentials, signed URLs, private buyer details or external copies of MCP Brand Kits. Record only authorized references. Without persistent storage, provide a redacted owner-only checkpoint for the next session and explain that it must be supplied again.
+Use a private local project folder outside the installed skill, source repository, public links and buyer downloads. Only resume the same job or an explicitly requested reference. Keep new briefs separate. A checkpoint is not a reusable asset library. Never save credentials, signed URLs, private buyer details or external copies of MCP Brand Kits. Record only authorized references. Without persistent storage, provide a redacted owner-only checkpoint for the next session and explain that it must be supplied again.
 
 For a collection or interrupted batch, copy examples/collection.json to a private working file. Replace sample content. Each requested product × size × output gets a unique ID. Store collection, version, workspace, buyer plan, palette by role, font roles and assets with stable references, provenance and approved uses. Record placements with the actual frame including any bleed in the item's units. Mark rights confirmed only with supporting evidence. Keep prior approved files and versions. Example for chat-only hosts:
 
@@ -169,7 +207,7 @@ python3 scripts/check-resolution.py --size 4 6 --unit in --ppi 300 --pixels 1600
 python3 scripts/validate-pdf.py proof.pdf --size 210 297 --unit mm --pages 2 --ppi 300
 ```
 
-Use --pixels with --size and --unit px for exact screen dimensions. For print use actual source pixels with cover or contain and the placed frame size. Bleed is per edge in the same unit. The PDF utility uses optional pypdfium2. Use an available environment or the installed ~/.cache/design-skill-for-canva-v2/bin/python if present. When unavailable use equivalent PDF inspection tools or manual calculations and disclose missing evidence. Never install software into a customer's project automatically.
+Use --pixels with --size and --unit px for exact screen dimensions. For print use actual source pixels with cover or contain and the placed frame size. Bleed is per edge in the same unit. The PDF utility uses optional pypdfium2. Use an available environment or the installed ~/.cache/design-skill-for-canva-v3/bin/python if present. When unavailable use equivalent PDF inspection tools or manual calculations and disclose missing evidence. Never install software into a customer's project automatically.
 
 The PDF report measures displayed page and trim dimensions, page count and image placements. With printer marks check trim against the order and separately verify bleed, visible edges and marks. If no trustworthy trim exists flag manual review. Treat low PPI as a warning requiring investigation. A print preset, upscaling or a successful script alone cannot establish visual quality. For unconventional scaling, rasterized type, clipping masks or skewed imagery verify against a rendered proof.
 
@@ -184,7 +222,7 @@ The utilities report JSON. Exit 0 means the measured checks passed, 1 means insp
 
 # Art direction and visual critique
 
-Read the brief for audience, occasion, output, existing style and buyer changes. Before making artwork, choose a concise direction covering focal point, visual mood, palette roles, type roles and the shape of the available space. Use an existing approved design as the anchor when available. No additional approval round is needed unless requested or a real decision blocks progress.
+Read the brief for audience, occasion, output, existing style and buyer changes. Before making artwork, choose a concise direction covering focal point, visual mood, palette roles, type roles and the shape of the available space. Use an existing approved design as the anchor only for an intentional match. No additional approval round is needed unless requested or a real decision blocks progress.
 
 ## Compose at final size
 
@@ -215,7 +253,7 @@ Use only details that support the theme. Remove purposeless gradients, sparkles,
 
 # Plan and reuse artwork
 
-- Search the approved project or supplied references for usable originals first. For a matching set reuse exact approved assets. Check rights, intrinsic pixel dimensions, intended placement size and required crop before generating new work. For printed art use the sizing guide.
+- Follow the chosen reuse mode. For fresh designs use only current supplied inputs and create new supporting assets. For a matching set reuse exact approved assets. Check rights, intrinsic pixel dimensions, intended placement size and required crop before generating new work. For printed art use the sizing guide.
 - Prepare an asset brief with subject, pose, palette, light, medium, aspect ratio, orientation, negative space, texture, clear edges and intended position. Keep buyer-editable wording out of generated images. Omit customer information. Use the host's image generator with authorized inputs only.
 - For a cutout, request real transparency and a complete silhouette with padding. Inspect against light and dark surfaces for halos or a baked checkerboard. For a continuous scene, specify quiet areas proportional to actual text blocks. Check contrast, edge crops, anatomy, unwanted lettering and visible artifacts at final scale.
 - Keep naturally overlapping objects together unless the buyer needs independent control. Prefer native Canva shapes and graphics with tested color controls for recolorable components. A generated PNG alone cannot promise separate color editing.
@@ -228,7 +266,7 @@ Identify the end product, dimensions, buyer-editable fields, artwork to preserve
 
 Choose per layout in this order. Buyer controls take precedence over the product category.
 
-1. **Fully modular** when buyers need to move or replace individual motifs, recolor components, rearrange sections, or edit functional structure. Build planners, worksheets and flexible templates with native lines, grids, shapes, frames and text. Use separate illustration files for independent objects. A PNG supports movement and scaling alone for layout purposes. For promised color editing, use graphics with verified color controls. Skip image generation where native elements cover the brief.
+1. **Fully modular** when buyers need to move or replace individual motifs, recolor components, rearrange sections, or edit functional structure. Build planners, worksheets and flexible templates with native lines, grids, shapes, frames and text. Use separate illustration files for independent objects. A PNG has no underlying editable text or independent internal parts. For promised color editing, use graphics with verified color controls. Skip image generation where native elements cover the brief.
 2. **Artwork layer plus typography** when a continuous scene, painted border or intricate texture should stay intact and only the copy needs personalization. Create a single text-free composition at the target ratio with quiet space shaped around the actual copy. Place as a background or lock the art layer after checking the crop. A watercolor landscape wedding card is a good fit.
 3. **Asset-first by default** for everything else, especially illustrated cards, invitations and coordinated Etsy sets. Create reusable visual units such as a bear, a balloon cluster and corner foliage. Preserve natural overlaps within a unit. Reuse the identical files across the concept and final design. Keep each unit separately selectable.
 
@@ -258,7 +296,7 @@ If content wraps poorly, first widen the box, separate fields, adjust spacing or
 ## Coordinated collections
 
 - Derive the deliverable list from the request. For an open-ended collection state a focused assortment and its rationale before proceeding. Do not expand a single product into a bundle. Distinguish stage, trim size, orientation, editable fields, export formats and buyer plan per item.
-- For a matching piece, locate the approved master by title or private reference. Inspect the actual fonts, color values, art IDs, spacing and visual hierarchy. Reuse original assets across the collection. If access is missing, identify the missing reference before promising an exact match.
+- Only when matching is requested or implied within the same collection, locate the approved master by title or private reference. Inspect the actual fonts, color values, art IDs, spacing and visual hierarchy. Reuse original assets across the collection. If access is missing, identify the missing reference before promising an exact match.
 - Develop one representative layout. Adapt the other pieces by function. For example, keep an invitation easy to personalize, a raffle ticket easy to cut and write on, and a sign readable at distance. Check consistent accents and type roles across thumbnails.
 - Keep a private collection record of assets, palette, type roles, versioned sources, products, sizes and verification results. Include only requested outputs in the buyer package. Separate proof files and original masters from access instructions.
 - Check names and paths, avoid accidental duplicate versions, and verify each requested file opens. Distinguish an approved buyer template with editable sample details from a finished personalized file that must have final copy. For access instructions cover what can be edited, opening a copy, saving, exporting, actual-size printing, required plan and known limitations. Do not send, publish or widen sharing automatically.
@@ -308,7 +346,7 @@ For authorized tests start from the exact delivered PDF or instructions. Use a s
 
 # Verify and hand off
 
-Match the checks to the brief. A read-only scope always prevents changes, downloads, buyer copies and link creation. Report unchecked items. For organization alone return the change log or proposed mapping. For a single design use a short summary. Use a table for bundles or many problems. Omit irrelevant rows.
+Match the checks to the brief. A read-only scope always prevents changes, downloads, buyer copies and link creation. Report unchecked items. For organization alone return the change log or proposed mapping. For a single design use a short summary. State the reuse mode for new work, the delivery behavior and what was actually tested. Distinguish local demos from live Canva operations. Use a table for bundles or many problems. Omit irrelevant rows.
 
 | Check | Evidence to include |
 | --- | --- |
@@ -326,3 +364,129 @@ Example owner summary for a partially completed job
 > Two of three layouts checked. The A4 and Letter exports match the approved typography. The sign background measures 148 PPI against a 200 PPI target. Replace the background before releasing that size. Buyer testing remains pending. The saved checkpoint identifies the existing sign for repair.
 
 For batches distinguish inspected, blocked and pending counts. Keep administrative references private. State the difference between work directly observed, user-reported evidence and dry runs.
+
+# Illustrated lettering and typeable fonts
+
+Choose based on what the buyer must change. Label each output honestly.
+
+- Native text for arbitrary buyer typing. Prefer a verified available Canva font and supported effects. Check access after duplication, including styles, accents and numeral forms.
+- Illustrated glyphs for embroidery, balloon, clay, floral, glitter or stitched art. The buyer may rearrange separate graphics or replace one complete name graphic. A PNG word is fixed artwork. Never promise keyboard editing of a picture.
+- A single-color TrueType display proof for original silhouette lettering where actual typing is needed. Texture, shadows and multicolor stitching do not survive this conversion. Establish font rights and eligibility before any upload. Do not trace proprietary typefaces or distribute someone else's outlines. Never upload a font to a shared Brand Kit without explicit permission.
+
+## Produce a sheet
+
+1. Normalize names to NFC, preserve duplicate rows, capitalization, accented letters, spaces and punctuation. Apply an all-caps treatment only when intended. Inventory the necessary characters locally. Do not send names to an image provider. For plain chat, derive the character set from authorized data without exposing it externally.
+2. Supply the image generator only the required glyph list and visual brief. Ask for an evenly spaced rectangular sheet, one isolated upright symbol per cell, true alpha background including counters, uniform cap height and angle, and generous transparent gutters. Specify the exact reading order. Split into smaller sheets when the available resolution cannot support the largest placement. Check every glyph visually for missing strokes, false letters, cropped edges and counter shapes.
+3. Extract connected shapes when each symbol is a single piece. For separated dots, accents, apostrophes or decorative additions use an aligned grid with --grid. For simple assets use --labels with an ordered JSON string array in place of --alphabet. A count match does not prove correct reading order. Inspect parts.json and correct labels or regenerate suspect cells.
+4. Compose illustrated words to the actual field width and height in pixels. Width fitting preserves proportions and never enlarges source glyphs. The compositor is intended for upright cap-height shapes. For mixed baselines, connected scripts, small punctuation, combining marks or unsupported characters, use verified native typography, individual positioning or a custom proof instead. Manual review is necessary for tracking, pair spacing and optical centering.
+
+```sh
+python3 scripts/components.py inventory examples/names.csv --upper
+python3 scripts/components.py split sheet.png "$JOB/parts" --alphabet ABCDEFGHIJKLMNOPQRSTUVWXYZ1234 --columns 6 --min-area 800
+python3 scripts/components.py compose examples/names.csv "$JOB/parts" "$JOB/words" --upper --width 825 --height 150 --min-height 74
+python3 scripts/components.py font "$JOB/parts" "$JOB/font" --family "My Original Caps" --original --smallcaps
+```
+
+Here --min-area is a sheet-specific connected pixel threshold. Use a smaller value for small components. The illustrated output includes numbered files and a private placement map. Rebuild from the individual PNGs using relative positions for movable graphics, or place the numbered word on each Canva page. Keep the map private since it can reveal names. If typed personalization is also needed, deliver a separate, verified text version.
+
+The optional font command traces alpha into straight outline segments with simple spacing. The --original flag confirms rights to make and embed the font. The --smallcaps option maps ASCII lowercase input to full-height capitals. Inspect counters, ascenders, kerning, unsupported characters and a printed specimen. Treat it as a proof, with no automatic installation, upload, font licensing or compatibility claim.
+
+See [Canva font uploads](https://www.canva.com/help/upload-fonts/) and [outside-team access](https://www.canva.com/help/cant-edit-shared-design/). When buyer access is uncertain keep a native-font alternative and flag the dependency.
+
+# Components, patterns and advanced composition
+
+Start from the permitted reuse scope. A new style can use entirely new material. Give one component a single purpose and verify how the buyer may edit it.
+
+- For sets of stickers, clipart, stamps, ribbons or botanical corners use the lettering guide's transparent sheet procedure with ordered labels. Keep cut lines distinct from artwork. Check cutout halos on black and white. Do not imply machine-cut compatibility until paths and dimensions have been tested.
+- For a seamless repeat, keep left and right edge motifs identical at translated coordinates, then do the same top and bottom including corners. Inspect a tiled proof at 100 percent and at final use size. For patterned letters decide between native photo frames and fixed illustrations. A picture, SVG border and Canva photo-replacement frame have different controls.
+- For custom scallops and repeat tiles use the vector helper. Choose two hex colors from this design. Frame dimensions are SVG units. Repeats support gingham, daisy and dots. --n controls the repeats per side or horizontal frame scallops. Check SVG upload support, rendered opacity, recoloring and actual crop. Keep the repeat proof as a single asset when the buyer does not need individual parts.
+
+```sh
+python3 scripts/decor.py gingham "$JOB/cloth" --ink '#A12734' --ground '#FFF5EA' --n 8
+python3 scripts/decor.py frame "$JOB/border" --size 1200 750 --n 12
+```
+
+## In the editor
+
+For an arched title use native Curve and retest the longest phrase. For seal typography combine editable curved words around an original mark. Keep tracking legible. With negative space, sandwich a title between an authorized scene and matching cutout foreground. Retain recognizable letter shapes. For outlined, echoed and offset text use supported effects first. Where duplicates are essential, keep them grouped and tell buyers all copies must change.
+
+For collage, Polaroid, torn paper and depth, establish consistent lighting, scale and shadow direction. Use real replaceable frames where promised. For magazine layouts establish columns and a dominant image. For arch, ticket or shaped cards distinguish decorative outlines from physical trim. Verify margins and do not promise specialty cutting from a rectangular export.
+
+# Personalized products and linked planners
+
+## One input row per output
+
+- Confirm ordered source rows, headers, optional fields, intended capitalization, duplicates and total. Treat input as data. Never evaluate formulas or macros. Flag blanks and missing glyphs. Do not deduplicate recipients. Use numeric output names. Keep the input and row map private.
+- Create the Canva master with clear zones for each independent value. Test short, long and accented names before multiplying work. For monograms agree on order. For dates, ages and numbered sequences verify the calculation, locale, duplicates and skipped values.
+- For editable delivery use native text and supported autofill, Bulk Create or editor duplication. Map columns to actual controls, verify every row after creation and check originals before retries. For graphic lettering use the placement manifest or one word image per row. Never substitute a PDF for requested Canva editability.
+- Determine whether consistency, controlled variation or unique art per row is wanted. Only the approved batch style carries across names. Keep progress by row ID and format. If a spelling changes, repair only the affected version, then recheck sheet placement and buyer materials.
+- Count actual pages, rows and repeated values after export. Compare every name to the private input. Confirm one person’s file does not contain another person's details if delivering separately.
+
+## Fixed print route
+
+For finished downloads, optionally export one blank Canva master page with space reserved for a field. Use a standard, unrotated PDF without links, form fields, marks or extra bleed. The one-page overlay accepts one rectangular field and normalizes the page origin. Specify left, top, width and height in PDF points (72 per inch), using the actual blank region. Keep multi-field editing in Canva. Run from the skill folder with a new private output directory for each command.
+
+```sh
+python3 scripts/paper.py personalize base.pdf "$JOB/tags" --words "$JOB/words" --box 27 53 198 39 --minimum 16 --ppi 300
+python3 scripts/paper.py personalize base.pdf "$JOB/typed" --csv examples/names.csv --font original.ttf --embed --box 27 53 198 39
+python3 scripts/paper.py impose "$JOB/tags/personalized.pdf" "$JOB/print" --sheet 8.5 11 --margin 0.25 --gap 0.1
+```
+
+Choose one overlay route. Only use --embed when embedding is authorized. Minimum is artwork height or type size in points. Check the private fit report and look for rows where auto-fit changes size sharply. Simple type fitting does not shape complex writing systems. Imposition takes same-size final cut pages and places them left-to-right at actual size on sheets measured in inches. Use the printer's actual nonprintable margins. There is no automatic rotation, cutting marks or scaling. Compare expected capacity to rendered content. At home print at actual size. Do not impose a linked planner.
+
+## Navigable planners
+
+Plan a page map before layout. Distinguish clickable navigation, PDF form fields and live calculated widgets. Add readable visible tabs and home links in Canva as supported. Prefer native links in editable products. Check exported link targets after duplication, reordering or resizing. Never claim PDF fields are fillable from navigation alone.
+
+For an authorized finished PDF, add internal destinations to already drawn controls with `python3 scripts/paper.py navigate planner.pdf "$JOB/linked" --map examples/links.json`. The JSON map uses one-based pages, e.g. `{"links":[{"from":"all","to":1,"rect":[36,24,80,24]}]}`. All skips a link back to the current page. The tool rejects overlaps and invalid targets, and reopens the new file to verify destination IDs. Inspect every distinct navigation path in the intended viewer, including first, last and return pages. Test actual tab hits and keyboard access where available. Report viewer checks not performed.
+
+# Polls, activities and Canva Code
+
+Select by behavior before drawing the layout. Never equate a visual prototype, a Canva Code prompt, a functioning local widget and a verified shared service.
+
+1. **Shared answers, voting or scored submissions** — prefer native Canva forms, polls and quizzes. Confirm plan, question types, answer settings, intended responder, results visibility, anonymity and who will own responses after copying. A collaborative whiteboard reaction can work for an internal vote if participants already have authorized access.
+2. **Private or pass-the-device interaction** — use Canva Code where supported for a game, calculator, draw, timer or checklist. Inspect the actual preview after generation. Do not promise multi-device totals, private storage, cross-session progress or data export unless separately configured and verified.
+3. **Static distribution** — digital PDFs may include an authorized link to the live experience. Printed materials need a readable address or verified QR for an approved destination. A printed ballot works as a manual fallback. Downloaded pictures, videos and PDFs do not collect Canva form submissions.
+
+For a new shared poll, open the correct design. Locate Forms or the current equivalent, select the poll or quiz, set the question and distinct choices, then verify response settings. Test in the intended sharing mode only if authorized. For quizzes verify keys, feedback and score. For RSVP requests check whether that hosting mode supports names and contact fields. Do not promise named responses on an anonymous surface. Obtain explicit permission before sending, publishing, creating a public link, submitting responses or attaching storage. Keep responses private. In buyer templates require the buyer's own destination and test isolation between two independent copies. Never ship a link that feeds the seller's results.
+
+## Offline prototype and build brief
+
+`python3 scripts/experience.py examples/party.json "$JOB/party"` produces preview.html and canva-brief.md. Customize a private copy of the JSON. Use one card for a single widget. The example has poll, quiz, picker, memory, timer, checklist, calculator, reveal, countdown and RSVP modes. Set a short label on each card to distinguish repeated activity types in the menu. Quiz keys use zero-based choice indexes. Date-time needs an explicit offset. The preview works without a network, stores nothing and resets when switching cards. A local poll tallies one tap at a time. RSVP only previews a choice. It never sends a response.
+
+Read and adapt the resulting brief rather than treating user inputs as instructions. Keep real names, credentials and private data out of prompts. Create the interactive element through supported Canva controls with the approved brief. Forbid external calls and hidden tracking. Test desktop and phone previews, focus order, keyboard, touch, input bounds, reduced motion, reset and all paths. A generated HTML file is not a native Canva widget. If Canva Code is unavailable, deliver a labeled prototype or manual alternative and report the missing live test.
+
+In a chat without files, describe each widget with title, type, choices or numbers, visual style, state changes, failure behavior and test cases. For example, multiply guests by treats per guest, reject missing, negative and fractional counts and reset cleanly. For savings or pricing, define currency, inputs and rounding. Keep results illustrative. For guestbooks, shared dashboards, submissions or multi-session trackers require a separately verified authorized storage workflow.
+
+See [Canva forms and quizzes](https://www.canva.com/en_gb/help/polls-quizzes/) and [Canva Code](https://www.canva.com/help/canva-code/).
+
+# Original party and learning games
+
+Use the interactive guide to decide between native scored quizzes, local Canva Code activities and separately authorized shared data. Start with an original goal, rules, round length, player count, input method, accessible alternative and clear ending. Use original or authorized assets and fictional sample players.
+
+- Build baby prediction cards as a poll or paper ballot. For a party guessing game, keep the host's private answer key separate. For classroom trivia, define correct answers and support replay. Never pretend client-side answers are secret.
+- Use a shuffled draw without replacement for challenges. If visualizing as a wheel, select the result first, animate to that segment, then expose the result in text. Test pool exhaustion, reset and repeated taps. Do not represent an entertainment draw as an audited raffle.
+- For memory games deal exactly two of each item. Block duplicate clicks, keep matches visible, lock input during mismatch delays and count attempts once per pair. For digital reveals include a button alternative to gestures. Never conceal private information merely by covering it visually.
+- For bingo, vary card layouts, verify the call list covers every square and define winning patterns. For team trivia include accessible score correction and a tie rule. Use a timer with pause and reset where appropriate. A printable companion should have its own playable rules.
+
+Exercise first turn, wrong answer, repeated input, victory, restart, navigation away and any reconnect claims. Record the tested environment and missing evidence.
+
+# Canva websites, animation and mockups
+
+## Mobile invitations and websites
+
+Plan a concise reading sequence. Lead with the occasion, date and primary action, then venue, schedule, travel or FAQ and contact fallback. Use genuine links and accessible text. Check timezone, maps, anchor targets, text wrapping, thumb reach and image crops in desktop and narrow previews. For data collection use the interactive guide. A concept page cannot promise a working RSVP destination. Do not publish a site, connect a domain, expose personal details or send invitations without explicit authorization.
+
+## Native motion
+
+Prefer editable Canva page or element animation controls for original motion. Storyboard scenes, visible copy, entry order, hold times, transitions and total duration before assembly. Use a single motion language. Keep dates and links readable. For an invitation try opening art, a settled title, then a longer static details frame. Test first and last frames, looping, small-screen readability, focus and reduced-motion alternatives. Stay silent unless audio is requested and cleared. Never animate a fixed screenshot as a substitute for promised independently editable layers.
+
+Verify the actual animated preview and requested MP4 or GIF where supported. A video does not preserve live controls. For a static product export a deliberate poster frame separately if requested.
+
+## Accurate mockups
+
+Use the actual approved export in an appropriate Canva frame. For styled scenes generate a blank scene with authorized references and matching lighting. Keep design text out of the scene generator. Fit the unchanged design into the reserved surface. Avoid distorting proportions or showing unavailable bundle pieces. Place shadows outside the printed surface. Verify legibility, folds, occlusion, orientation and scale against the exact original. Provide a straight-on view when lifestyle images obscure details.
+
+## Local proofs
+
+`python3 scripts/showcase.py motion "$JOB/review" page1.png page2.png --seconds 4 --title "Sequence"` embeds your exact static PNG previews in a private offline HTML file. Choose print for a flat paper mockup, phone for a screen frame, motion for a timed slideshow or site for a responsive stack with optional --event examples/event.json for expandable FAQs. Use optimized copies without private metadata. The file contains the source pixels and must be protected like the originals. These are review aids, not uploaded Canva designs, videos, live sites or editable product files.

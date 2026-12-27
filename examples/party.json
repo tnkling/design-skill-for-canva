@@ -1,0 +1,21 @@
+{
+  "title": "The winter social",
+  "intro": "Choose an activity and pass the screen around the table.",
+  "ink": "#173E32", "accent": "#9D3239", "paper": "#FFFBF0",
+  "cards": [
+    {"type":"poll","title":"Which treat should we bake?", "choices":["Gingerbread stars","Cinnamon buns","Orange shortbread","Peppermint bark"]},
+    {"type":"quiz","title":"Winter trivia","questions":[
+      {"ask":"How many arms does a typical snow crystal have?","choices":["Four","Six","Eight"],"answer":1},
+      {"ask":"Which one stays green through winter?","choices":["Birch","Maple","Spruce"],"answer":2},
+      {"ask":"What makes the days shorter in winter?","choices":["Earth’s tilted axis","Cloud cover","The Moon"],"answer":0}
+    ]},
+    {"type":"picker","title":"Draw a challenge","choices":["Mime a melting snowman","Name five winter spices","Draw a reindeer with your eyes closed","Invent a cookie flavor"]},
+    {"type":"memory","title":"Find the pairs","choices":["Holly","Pine","Clove","Snow","Frost","Cocoa"]},
+    {"type":"timer","title":"One minute challenge","seconds":60},
+    {"type":"checklist","title":"Ready for guests?","choices":["Set the table","Light the tree","Fill the cocoa station","Put out the games"]},
+    {"type":"calculator","title":"Plan the treats","what":"Cookies","people":12,"each":3},
+    {"type":"reveal","title":"Open a surprise","choices":["Pick the next game","Trade seats with a friend","Choose tomorrow’s breakfast"]},
+    {"type":"countdown","title":"Until the party","date":"2030-12-20T18:00:00-05:00"},
+    {"type":"rsvp","title":"Will you join us?","choices":["Count me in","Maybe","I can’t make it"]}
+  ]
+}

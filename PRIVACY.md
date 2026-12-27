@@ -1,6 +1,14 @@
 # Privacy notice
 
-This Community Edition includes instructions, configuration and optional local Python utilities. The optional checks inspect local artwork, page geometry, PDFs and file lists. The link checker does not visit destinations. Results go to standard output and may contain filenames. The project tool writes a user-selected local JSON file only on a mark command. It can contain project metadata, design IDs and progress notes. Keep it private, outside the repository and customer package. Delete the record locally when no longer needed. The portable prompt builder reads repository text and writes the bundled prompt. Installing dependencies contacts your configured package source. Your AI host may see tool output. It has no hosted backend, tracking code, analytics or database. Running it does not automatically send work to the project maintainer. The maintainer can see information you submit through GitHub, including your username and report contents. Public issues, commits and pull requests can be indexed or copied. Use synthetic examples. For security reports use [private reporting](SECURITY.md).
+The Community Edition includes instructions, configuration, offline previews and optional local utilities. The project runs no hosted service, analytics or shared asset database. Running the tools does not automatically send work to the maintainer. Installing dependencies contacts your configured package source. Your AI host may see commands and output, including filenames, identifiers and character inventories.
+
+## Files you control
+
+- The checks read local artwork, page geometry, PDFs and file lists. The link checker reads destinations without visiting them. The portable edition builder reads the guides and writes a text file.
+- Project checkpoints can include design IDs and notes. The optional private catalog writes selected references and tags only when requested. Removing an entry leaves the actual Canva asset and local source intact.
+- The production tools create new folders for generated assets, PDFs, fonts, HTML and reports. A CSV, placement map, word image or sheet can identify people even with numbered filenames. Keep them in a private job folder. Separate each recipient's files and exclude working data from customer packages.
+- HTML previews embed artwork or activity data, including any quiz answer keys. Activity state stays in the open page. These previews do not transmit responses. Live forms are separate. Confirm the response owner, who can see the data and when it will be removed before collection. Check each buyer copy in isolation.
+- Delete local files, temporary copies and backups when no longer needed in line with your obligations. Keep real orders out of this repository. The maintainer can see information you submit through GitHub. Public issues, commits and pull requests can be indexed or copied. Use synthetic examples. For security reports use [private reporting](SECURITY.md).
 
 ## Where work goes
 
