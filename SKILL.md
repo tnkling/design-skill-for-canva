@@ -1,13 +1,13 @@
 ---
-name: canva-designer
-description: Create, edit, resize, organize and visually review designs in Canva. Use for editable Etsy templates, coordinated collections, printables, Free versus Pro checks, artwork sizing and export QA in Canva. Include sizing supplied artwork for print. Skip unrelated image generation, listing copy and work in another specified editor.
+name: design-skill-for-canva
+description: Create, edit, resize, organize and visually review designs in Canva. Use for editable Etsy templates, resumable batches, coordinated collections, printables, Free versus Pro checks, artwork sizing and export QA in Canva. Include preflight and packaging of Canva products. Skip general digital product ideation, unrelated image generation, listing copy and work in another specified editor.
 metadata:
-  version: "2.0.0"
+  version: "2.1.0"
 ---
 
 # Design Skill for Canva
 
-Community Edition 2.0.0 · Independent project by tnkling · https://github.com/tnkling/canva-designer · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Community Edition 2.1.0 · Independent project by tnkling · https://github.com/tnkling/design-skill-for-canva · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
 
 ## Start with the user's outcome
 
@@ -21,6 +21,10 @@ Preserve the requested scope. For narrow repairs change only the affected materi
 - Keep real customer data out of examples and generation prompts. Limit access and screenshots to the task. Do not transmit private material to other providers without authorization. Keep MCP Brand Kits within authorized Canva design work. Never use Canva data to train or evaluate external models. Follow https://www.canva.dev/docs/apps/mcp/usage-policy/
 - Preserve originals and respect autosave. Require explicit authorization for public links, permission changes, purchases, deleting, sending files or publishing. Check destination visibility before moving work. No public link is necessary to create a private master.
 - Read-only overrides every production step. For an audit alone, inspect without edits, copies, exports, downloads or sharing. Work from visible evidence and supplied files. Report unavailable checks as pending.
+
+## Production sequence
+
+For Canva creation or release, run [Preflight](references/preflight.md) first. For a series, repeat job or interrupted run use the [Collection record](references/collection-record.md) to plan, checkpoint and reconcile each requested output. For a single straightforward edit avoid extra records or unrelated checks. Use [Automated checks](references/automated-checks.md) on available proofs, geometry and packages. Use manual equivalents if tools are unavailable. Keep owner-only evidence out of buyer materials.
 
 ## Route the work
 

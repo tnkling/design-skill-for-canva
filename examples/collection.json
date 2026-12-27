@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "collection": "Meadow Day",
+  "version": "v01",
+  "workspace": "sample-team",
+  "buyer": "free",
+  "design": {
+    "palette": {"ink": "#343D29", "paper": "#FFF4DD"},
+    "type": {"title": "Libre Baskerville", "body": "Lato"},
+    "assets": {"sprig": {"source": "sample-original", "rights": "check", "pixels": [900, 1200]}}
+  },
+  "items": [
+    {"id": "ticket", "size": [3.5, 2], "unit": "in", "ppi": 300, "output": "template",
+     "fields": ["name", "date"], "placements": [{"asset": "sprig", "frame": [1, 1.5]}]},
+    {"id": "sign", "size": [18, 24], "unit": "in", "ppi": 150, "output": "print-pdf",
+     "fields": [], "placements": [{"asset": "sprig", "frame": [4, 6]}]},
+    {"id": "story", "size": [1080, 1920], "unit": "px", "output": "png",
+     "fields": [], "placements": []}
+  ]
+}

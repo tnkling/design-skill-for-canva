@@ -30,7 +30,7 @@ python3 scripts/check-resolution.py --size 4 6 --unit in --ppi 300 --pixels 1600
 python3 scripts/validate-pdf.py proof.pdf --size 210 297 --unit mm --pages 2 --ppi 300
 ```
 
-Use --pixels with --size and --unit px for exact screen dimensions. For print use actual source pixels with cover or contain and the placed frame size. Bleed is per edge in the same unit. The PDF utility uses optional pypdfium2. Use an available environment or the installed ~/.cache/canva-designer-v2/bin/python if present. When unavailable use equivalent PDF inspection tools or manual calculations and disclose missing evidence. Never install software into a customer's project automatically.
+Use --pixels with --size and --unit px for exact screen dimensions. For print use actual source pixels with cover or contain and the placed frame size. Bleed is per edge in the same unit. The PDF utility uses optional pypdfium2. Use an available environment or the installed ~/.cache/design-skill-for-canva-v2/bin/python if present. When unavailable use equivalent PDF inspection tools or manual calculations and disclose missing evidence. Never install software into a customer's project automatically.
 
 The PDF report measures displayed page and trim dimensions, page count and image placements. With printer marks check trim against the order and separately verify bleed, visible edges and marks. If no trustworthy trim exists flag manual review. Treat low PPI as a warning requiring investigation. A print preset, upscaling or a successful script alone cannot establish visual quality. For unconventional scaling, rasterized type, clipping masks or skewed imagery verify against a rendered proof.
 

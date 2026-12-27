@@ -18,7 +18,7 @@ sections.append("All guides are included below. Use the relevant sections direct
                 "formulas and actual tool evidence. Never assume scripts or editor access.")
 sections.extend((root / p).read_text(encoding="utf-8").strip() for p in paths)
 content = "\n\n".join(sections) + "\n"
-target = root / "canva-designer.txt"
+target = root / "design-skill-for-canva.txt"
 if args.check:
     if target.read_text(encoding="utf-8") != content:
         parser.error("Regenerate the portable prompt")

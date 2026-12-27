@@ -1,18 +1,57 @@
 # Design Skill for Canva
 
-**Community Edition v2.0.0** · Independent project · [Portable instructions](canva-designer.txt) · [Privacy](PRIVACY.md) · [License](LICENSE)
+**Community Edition v2.1.0** · Independent project · [Portable instructions](design-skill-for-canva.txt) · [Privacy](PRIVACY.md) · [License](LICENSE)
 
 Give an AI assistant instructions for building editable Canva designs, from Etsy invitations and printable planners to social graphics and matching collections. The assistant chooses how to split the artwork into layers, keeps customizable copy in native Canva text boxes, and checks the rendered pages when it has access.
 
 **No fixed canvas size.** Give a size if you have one. Otherwise the assistant chooses a format for the product, audience and destination, explains the choice and preserves existing dimensions on edits. Matching products can have different dimensions.
 
-> Use $canva-designer to create a coordinated welcome sign and raffle ticket for a US baby shower. Pick a size for each, reuse my uploaded illustration, and make each personalization field editable. Check the print resolution and tell me what still needs a Free buyer test.
+> Use $design-skill-for-canva to create a coordinated welcome sign and raffle ticket for a US baby shower. Pick a size for each, reuse my uploaded illustration, and make each personalization field editable. Check the print resolution and tell me what still needs a Free buyer test.
+
+## What changed in 2.1
+
+The skill focuses on production in Canva. It works with your authorized editor and official connector. Keep general product research in your planning workflow. See the [change history](CHANGELOG.md).
+
+| Stage | How it works |
+| --- | --- |
+| Before Canva | [Preflight](references/preflight.md) checks dimensions, artwork requirements, rights and intended buyer tasks before generating art. |
+| In Canva | Build one native proof, check every intended field and reuse approved art across a collection. |
+| After interruption | [Resume from a private record](references/collection-record.md). Reconcile uncertain jobs with Canva before retrying. |
+| Before delivery | [Measure the actual proofs](references/automated-checks.md), inspect flagged areas and simulate the authorized buyer journey. |
+
+### Try the included example
+
+In a local checkout, run the following read-only commands. No account connection is needed for these examples.
+
+```sh
+python3 scripts/project.py examples/collection.json plan
+python3 scripts/qa.py contrast '#343D29' '#FFF4DD'
+python3 scripts/qa.py layout examples/boxes.json
+```
+
+The [sample collection](examples/collection.json) has three outputs. The 3.5 × 2 inch ticket needs 1050 × 600 pixels at 300 PPI. The 18 × 24 inch sign uses a separate 150 PPI target. The story is measured in screen pixels. The example flags two pending rights checks and deliberately returns 1. Resolve permissions before release. Templates still need separate buyer testing.
+
+### Continue a batch
+
+Copy the sample JSON outside the repository into a private working folder and replace its contents with your actual plan. Use a separate record per release. Include only authorized IDs and notes. The assistant can update this record at creation and inspection milestones. Recovery requires that you retain the file and grant the next session access. It never creates a design by itself.
+
+> Resume the collection from my private project record. Check whether the sign that timed out already exists in Canva. Leave checked designs alone. Report unresolved jobs before retrying.
+
+### Quality tools
+
+Run `python3 scripts/qa.py --help` for six offline modes. Image comparison and transparency use Pillow. PDF link checks use pypdf. Color, geometry and package checks use only Python. Keep manifests and link lists outside buyer folders. The sample [box list](examples/boxes.json) uses real coordinates in one consistent unit. The [package example](examples/package.json) illustrates a custom allowlist and illustrative limits. Verify applicable marketplace limits for the actual product.
+
+| Host | Setup and evidence |
+| --- | --- |
+| Codex | Install the folder below. The connector preview and print check were exercised on a private invitation. Editing, browser control and plan access depend on the session. |
+| Claude or Gemini | Attach the portable instructions to a private chat or add them to the host's supported instruction area. Ask it to confirm available Canva and browser tools first. Live operation on these hosts is untested. |
+| Chat without tool access | Use the full prompt for planning, manual inspection and recovery checklists. No account access is granted. |
 
 ## Quick start
 
 **Want the assistant to work inside Canva?** Use an assistant with browser or computer control enabled. This download provides instructions. It cannot enable browser control, sign in or install an integration for you.
 
-1. **Load the skill.** In Codex, install it as described below and start a chat with `$canva-designer`. In another assistant, attach [canva-designer.txt](canva-designer.txt) or paste its contents and say “Follow these instructions.” Use a private chat for private designs.
+1. **Load the skill.** In Codex, install it as described below and start a chat with `$design-skill-for-canva`. In another assistant, attach [design-skill-for-canva.txt](design-skill-for-canva.txt) or paste its contents and say “Follow these instructions.” Use a private chat for private designs.
 2. **Connect the right workspace.** Open [Canva](https://www.canva.com/) in the browser your assistant can control. Sign in yourself and select the intended team. Open your design or folder, or start from Home for a new project. If prompted, grant access only to the intended tab or session. If the assistant uses a separate browser, complete sign-in there when it hands control to you. Never paste passwords or security codes into chat.
 3. **Describe the job.** Give the design title or authorized link when applicable, intended use, any fixed sizes, buyer plan and desired outputs. Say whether the assistant may edit a copy or should only inspect. Try the read-only example first.
 4. **Check the handoff.** Expect the assistant to identify the workspace, explain what it could inspect and report actual results. If it cannot see the editor, a link alone will not give it control.
@@ -44,15 +83,15 @@ Editable Etsy templates default to Free buyers. This is a guided audit using ava
 
 ## Use as a skill
 
-For assistants that load SKILL.md, place this repository in a skill directory named `canva-designer`. Keep the references and scripts alongside SKILL.md. For a fresh Codex installation with the default skills path, run
+For assistants that load SKILL.md, place this repository in a skill directory named `design-skill-for-canva`. Keep the references and scripts alongside SKILL.md. For a fresh Codex installation with the default skills path, run
 
 ```sh
-git clone https://github.com/tnkling/canva-designer.git ~/.codex/skills/canva-designer
+git clone https://github.com/tnkling/design-skill-for-canva.git ~/.codex/skills/design-skill-for-canva
 ```
 
-For an existing clean clone of this repository, check for local changes first and update with `git pull --ff-only` inside that clone. For a manual installation, keep a backup of local customizations and replace the whole skill folder. Start a new chat and invoke `$canva-designer` with your brief. The command is unchanged in v2.
+For an existing clean clone of this repository, check for local changes first and update with `git pull --ff-only` inside that clone. For a manual installation, keep a backup of local customizations and replace the whole skill folder. Start a new chat and invoke `$design-skill-for-canva` with your brief. The old command was `$canva-designer`. Move that skill folder to `design-skill-for-canva` when upgrading and update any saved prompts. Do not leave both active. Older releases retain their original names. For a Git installation, update the remote with `git remote set-url origin https://github.com/tnkling/design-skill-for-canva.git` if needed.
 
-The [entry point](SKILL.md) loads relevant [guides](references) by task. The [plain-text edition](canva-designer.txt) bundles every guide for assistants without skill folders. It works as instructions within the capabilities and context limits of your host. It does not install the Python tools.
+The [entry point](SKILL.md) loads relevant [guides](references) by task. The [plain-text edition](design-skill-for-canva.txt) bundles every guide for assistants without skill folders. It works as instructions within the capabilities and context limits of your host. It does not install the Python tools.
 
 ## Optional local print checks
 
@@ -66,12 +105,12 @@ python3 scripts/check-resolution.py --size 1080 1920 --unit px --pixels 1080 192
 
 The second example fills a 16 × 20 inch frame after cropping. It reports 225 PPI and flags the shortfall. Change the target for your printer or use case. The tool cannot recover detail from upscaled artwork.
 
-For optional inspection of an actual export, install the PDF reader in an isolated environment. On macOS or Linux, for example,
+For optional inspection of an actual export, install the optional dependencies in an isolated environment. On macOS or Linux, for example,
 
 ```sh
-python3 -m venv ~/.cache/canva-designer-v2
-~/.cache/canva-designer-v2/bin/python -m pip install 'pypdfium2>=5.16,<6'
-~/.cache/canva-designer-v2/bin/python scripts/validate-pdf.py proof.pdf --size 8.5 11 --unit in --pages 1 --ppi 300
+python3 -m venv ~/.cache/design-skill-for-canva-v2
+~/.cache/design-skill-for-canva-v2/bin/python -m pip install -r requirements.txt
+~/.cache/design-skill-for-canva-v2/bin/python scripts/validate-pdf.py proof.pdf --size 8.5 11 --unit in --pages 1 --ppi 300
 ```
 
 Use the path to your own exported file and intended trim. Results are JSON. Exit code 0 means the requested measurements passed, 1 flags items for review and 2 indicates an input or inspection problem. Page size checks allow half a PDF point of rounding. The reader may fall back to the page boundary when there is no explicit trim box. It assumes conventional 72-unit inches and reports raster placements, including ones that might be masked. Review unusual page scales, printer marks, cropping, font appearance, editable layers and buyer permissions separately. No script can certify a template from a PDF alone.
@@ -100,7 +139,7 @@ Use the official Canva connection offered by your assistant. Sign in to your own
 
 Original project materials, including the optional utilities, by [tnkling](https://github.com/tnkling) are available free under [Creative Commons Attribution 4.0 International](LICENSE). You can adapt, redistribute and sell the licensed materials with attribution. When sharing them, retain applicable notices, link to the license and indicate changes. Example credit for a modified copy follows.
 
-> Adapted from [Design Skill for Canva by tnkling](https://github.com/tnkling/canva-designer), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changes include custom workflow instructions.
+> Adapted from [Design Skill for Canva by tnkling](https://github.com/tnkling/design-skill-for-canva), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changes include custom workflow instructions.
 
 Future separately created Pro features may be offered under separate paid terms. No paid edition is included here. Those terms cannot withdraw the permissions already granted for this edition. See [rights and independence](DISCLAIMER.md) for design outputs and third-party materials.
 

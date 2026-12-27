@@ -1,0 +1,11 @@
+# Preflight before generating art or creating designs
+
+For a new Canva product or release, make one short working brief. Skip unrelated checks for narrow edits. Use information already provided. Ask only about a real conflict or a missing decision with a material effect.
+
+1. Identify the authorized workspace, product, requested versions, buyer tasks, destination and delivery formats. Keep private masters, buyer copies, mockups, direct downloads and instruction PDFs distinct. Check which browser, Canva connector, generation and local measurement tools are actually available. Confirm the destination before uploading.
+2. Choose sizes with the sizing guide. Record orientation, physical or pixel units, trim, bleed per edge, safe area, crop, binding and printer requirements as applicable. List the largest promised print for each aspect ratio. Set a resolution target based on actual use.
+3. Work backward from the placed area of each raster, including bleed and cropping. Calculate minimum pixels before generation. Check likely generation limits. Recheck the actual artwork returned before uploading, including edges and transparency. For insufficient detail, prefer higher resolution originals, separate smaller motifs or native vector shapes. Disclose unresolved shortfalls and avoid selling unsupported sizes. Never silently change a customer's dimensions or count upscaling as original detail.
+4. Specify fixed art, movable pieces, independent text fields, replacement images, expected fonts and permitted substitutions. Record a Free or premium buyer target for editable items. Flag assets with uncertain provenance, prohibited redistribution, or unknown plan requirements. Keep provisional work private.
+5. For multi-item work, prepare a private collection record. For a small one-off use the same decisions inline. Resolve conflicts before affected work. Safe independent work can proceed. One proof comes before batch duplication.
+
+Example for a 4 × 6 inch invitation with a full-bleed background at 300 PPI and 0.125 inches per edge. Plan 1275 × 1875 pixels for the background. A separate 1 × 2 inch motif needs only 300 × 600 at that placement. Canva text stays native. Check the actual export after any crop or resize.

@@ -12,3 +12,9 @@ Match the checks to the brief. A read-only scope always prevents changes, downlo
 | Delivery | Confirm save, requested files, owner link and separately authorized buyer links, remaining blockers and next check. |
 
 When authorized, correct defects in Canva and inspect fresh renders and exports. A pre-fix export is stale. Recheck dependent items after any change. Keep failed or pending checks visible. An unavailable export or buyer account must not be reported as tested. State print limitations separately from buyer compatibility. Do not claim ready for sale with unresolved required checks.
+
+Example owner summary for a partially completed job
+
+> Two of three layouts checked. The A4 and Letter exports match the approved typography. The sign background measures 148 PPI against a 200 PPI target. Replace the background before releasing that size. Buyer testing remains pending. The saved checkpoint identifies the existing sign for repair.
+
+For batches distinguish inspected, blocked and pending counts. Keep administrative references private. State the difference between work directly observed, user-reported evidence and dry runs.

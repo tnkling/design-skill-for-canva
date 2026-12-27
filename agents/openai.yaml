@@ -1,4 +1,4 @@
 interface:
   display_name: "Design Skill for Canva"
   short_description: "Design, size, audit and organize projects in Canva"
-  default_prompt: "Use $canva-designer to create an editable Etsy product in Canva, choose dimensions for its intended use and check the buyer experience."
+  default_prompt: "Use $design-skill-for-canva to create an editable Etsy product in Canva, choose dimensions for its intended use and check the buyer experience."
