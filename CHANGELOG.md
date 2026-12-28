@@ -1,5 +1,11 @@
 # Change history
 
+## 3.2.0
+
+- Start with a download choice, a no-account exercise and a setup check that distinguishes available tools from confirmed access.
+- Add first-run troubleshooting, clearer installation paths and an offline installation check. Test the extracted ZIP without optional dependencies.
+- Keep the written guides under CC BY 4.0 and license the code under MIT from this version. Include the code notice in generated HTML. Earlier releases retain their original terms.
+
 ## 3.1.0
 
 - Make browser assembly the default. Skip whole-design AI generation and automatic template selection in both the editor and connector unless explicitly requested.

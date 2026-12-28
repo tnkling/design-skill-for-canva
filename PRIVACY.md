@@ -2,6 +2,8 @@
 
 The Community Edition includes instructions, configuration, offline previews and optional local utilities. The project runs no hosted service, analytics or shared asset database. Running the tools does not automatically send work to the maintainer. Installing dependencies contacts your configured package source. Your AI host may see commands and output, including filenames, identifiers and character inventories.
 
+The conversational setup check uses tools visible in the session without opening Canva. The local installation checker reads skill files and runs the bundled size calculation. Its optional media check imports installed packages. Neither check needs access to customer files.
+
 ## Files you control
 
 - The checks read local artwork, page geometry, PDFs and file lists. The link checker reads destinations without visiting them. The portable edition builder reads the guides and writes a text file.

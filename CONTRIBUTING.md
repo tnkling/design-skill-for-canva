@@ -2,15 +2,15 @@
 
 Open a pull request with the problem, a synthetic example and a description of the checks performed. Edit SKILL.md and the guides in references. Run `python3 scripts/build-portable.py` to refresh design-skill-for-canva.txt. Avoid hand-editing the generated edition. Test the requested workflow and a case with missing permissions. Use disposable designs only with authorization.
 
-Submit only material you have the right to share under [CC BY 4.0](LICENSE). By contributing you agree to license your contribution under those terms. You retain your rights. No exclusive rights are transferred. Keep secrets, client data, private links, proprietary templates and unlicensed assets out of commits and screenshots. Report vulnerabilities [privately](SECURITY.md).
+Submit only material you have the right to share. By contributing you agree to [CC BY 4.0](LICENSE) for the guides and examples, and [MIT](LICENSE-MIT) for the code, according to the [file scope](README.md#licensing). Apply the relevant license to each part of a mixed contribution. You retain your rights. No exclusive rights are transferred. Keep secrets, client data, private links, proprietary templates and unlicensed assets out of commits and screenshots. Report vulnerabilities [privately](SECURITY.md).
 
 ## Checks
 
-Run in a disposable Python 3.10+ environment. ReportLab is used to create synthetic fixtures. The quality checks use Pillow and pypdf.
+Use a source checkout for development. The end-user ZIP omits the tests and developer tools. Run in a disposable Python 3.10+ environment. ReportLab is used to create synthetic fixtures. The quality checks use Pillow and pypdf.
 
 ```sh
 python3 -m pip install -r requirements.txt
-python3 scripts/build-portable.py --check
+python3 scripts/check-install.py --media
 python3 -m unittest discover -s tests -v
 ```
 
@@ -24,6 +24,10 @@ NODE_PATH="$JOB/js-tests/node_modules" node tests/widget-check.cjs "$JOB/activit
 ```
 
 For routing changes, dry-run a narrow edit of an existing A5 page, a new multi-size collection, a digital-only export and a read-only audit without Free access. Check that no extra variants or unauthorized copies are created and that buyer status reflects the evidence.
+
+## Packaging a release
+
+From a reviewed checkout run `python3 tools/package.py ../release-3.2.0` with a new output directory outside the repository. Use the matching version for future releases. The builder extracts the ZIP in a temporary directory and checks the setup without third-party Python packages. Keep both licenses in the ZIP and check the portable TXT against the copy inside it. Keep project records, personal preferences and customer files out of the checkout. Update the release file list in scripts/check-install.py when introducing new files.
 
 ## Creative workflow checks
 

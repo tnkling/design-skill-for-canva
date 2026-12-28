@@ -1,13 +1,19 @@
 ---
 name: design-skill-for-canva
-description: Art-direct, build, edit and visually critique designs inside Canva. Use for new work from short briefs or visual references, editable Etsy products, personalized sets, interactive designs, print and export QA, Free versus Pro audits and file organization. Skip general ideation, standalone illustration, listing copy and work in another specified editor.
+description: Art-direct, build, edit and visually critique designs inside Canva. Use for Design Skill for Canva setup, new work from short briefs or visual references, editable Etsy products, personalized sets, interactive designs, print and export QA, Free versus Pro audits and file organization. Skip general ideation, standalone illustration, listing copy and work in another specified editor.
 metadata:
-  version: "3.1.0"
+  version: "3.2.0"
 ---
 
 # Design Skill for Canva
 
-Community Edition 3.1.0 · Independent project by tnkling · https://github.com/tnkling/design-skill-for-canva · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Community Edition 3.2.0 · Independent project by tnkling · https://github.com/tnkling/design-skill-for-canva · Instructions under CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · Separate software under MIT
+
+## First use and capability check
+
+For “setup”, “what can you do here?” or a first-run check, answer from the instructions actually loaded and the tools exposed in this session. State the version from this edition. Distinguish browser control, official Canva connector operations, host image generation and local file or script execution. Mark each available, unavailable or unknown. An available tool does not establish sign-in, workspace, plan or edit access. Do not open accounts, list designs, read preferences, install packages or write files for this check.
+
+Give one useful next step for the user's goal. With browser control, have the user select the intended workspace and sign in privately if needed. With only a connector, explain the relevant supported operations and any missing editor step. With chat alone, offer a design direction or critique of a supplied redacted screenshot. Never ask for credentials. Keep the answer short. When a clear production brief is already present, check capabilities as part of the work and proceed without a separate onboarding interview.
 
 ## Choose the right amount of work
 

@@ -35,7 +35,7 @@ def build(a):
     require(1 <= seconds <= 120, "Choose between 1 and 120 seconds per page")
     shell = (
         Path(__file__).resolve().parents[1] / "assets" / "showcase.html"
-    ).read_text()
+    ).read_text(encoding="utf-8")
     import re
 
     values = {
