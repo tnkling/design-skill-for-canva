@@ -2,6 +2,7 @@
 
 ## 3.2.0
 
+- Shorten the README and move setup, example briefs and optional commands into separate guides.
 - Start with a download choice, a no-account exercise and a setup check that distinguishes available tools from confirmed access.
 - Add first-run troubleshooting, clearer installation paths and an offline installation check. Test the extracted ZIP without optional dependencies.
 - Keep the written guides under CC BY 4.0 and license the code under MIT from this version. Include the code notice in generated HTML. Earlier releases retain their original terms.
@@ -25,7 +26,7 @@
 
 ## 2.1.0
 
-- Rename the GitHub repository and command to `design-skill-for-canva`. See [upgrade instructions](README.md#use-as-a-skill).
+- Rename the GitHub repository and command to `design-skill-for-canva`. See [upgrade instructions](docs/setup.md#update-or-remove).
 - Add a production preflight, private reusable collection records, per-output checkpoints and reconciliation after interrupted creation.
 - Add six offline checks for contrast, cutout transparency, measured layout, render changes, link annotations and delivery folders.
 - Expand art direction, buyer testing, packaging and handoff guidance. Add synthetic examples and continuous testing.

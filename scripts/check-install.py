@@ -9,6 +9,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 CORE = """
+docs/setup.md docs/examples.md docs/tools.md
 SKILL.md README.md agents/openai.yaml LICENSE LICENSE-MIT SECURITY.md PRIVACY.md
 DISCLAIMER.md CHANGELOG.md CONTRIBUTING.md requirements.txt design-skill-for-canva.txt
 assets/preview.html assets/showcase.html examples/boxes.json examples/collection.json
@@ -101,7 +102,7 @@ def main():
                     file=sys.stderr,
                 )
                 print(
-                    "See Optional local tools in README.md and use the same Python environment.",
+                    "See docs/tools.md and use the same Python environment.",
                     file=sys.stderr,
                 )
                 return 1

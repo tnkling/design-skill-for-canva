@@ -2,7 +2,7 @@
 
 Open a pull request with the problem, a synthetic example and a description of the checks performed. Edit SKILL.md and the guides in references. Run `python3 scripts/build-portable.py` to refresh design-skill-for-canva.txt. Avoid hand-editing the generated edition. Test the requested workflow and a case with missing permissions. Use disposable designs only with authorization.
 
-Submit only material you have the right to share. By contributing you agree to [CC BY 4.0](LICENSE) for the guides and examples, and [MIT](LICENSE-MIT) for the code, according to the [file scope](README.md#licensing). Apply the relevant license to each part of a mixed contribution. You retain your rights. No exclusive rights are transferred. Keep secrets, client data, private links, proprietary templates and unlicensed assets out of commits and screenshots. Report vulnerabilities [privately](SECURITY.md).
+Submit only material you have the right to share. By contributing you agree to [CC BY 4.0](LICENSE) for the guides and examples, and [MIT](LICENSE-MIT) for the code, according to the [file scope](DISCLAIMER.md#licensing). Apply the relevant license to each part of a mixed contribution. You retain your rights. No exclusive rights are transferred. Keep secrets, client data, private links, proprietary templates and unlicensed assets out of commits and screenshots. Report vulnerabilities [privately](SECURITY.md).
 
 ## Checks
 
