@@ -1,19 +1,27 @@
 ---
 name: design-skill-for-canva
-description: Create, edit, resize, organize and visually review designs in Canva. Use for editable Etsy templates, resumable batches, coordinated collections, printables, Free versus Pro checks, artwork sizing and export QA in Canva. Use for Canva lettering and custom type, personalized tags, patterns, mockups, Canva Code activities, forms, games, linked planners, animated invitations and websites. Include preflight and packaging of Canva products. Skip general digital product ideation, unrelated image generation, listing copy and work in another specified editor.
+description: Art-direct, build, edit and visually critique designs inside Canva. Use for new work from short briefs or visual references, editable Etsy products, personalized sets, interactive designs, print and export QA, Free versus Pro audits and file organization. Skip general ideation, standalone illustration, listing copy and work in another specified editor.
 metadata:
-  version: "3.0.0"
+  version: "3.1.0"
 ---
 
 # Design Skill for Canva
 
-Community Edition 3.0.0 · Independent project by tnkling · https://github.com/tnkling/design-skill-for-canva · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Community Edition 3.1.0 · Independent project by tnkling · https://github.com/tnkling/design-skill-for-canva · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
 
-## Start with the user's outcome
+## Choose the right amount of work
 
-For advice or setup, answer without changing projects. For production, use the signed-in Canva editor for layout and visual review, supported by Canva's official connector. Check actual capabilities per operation. If browser control is unavailable, use authorized connector operations and inspect rendered previews. If neither route can do the task, state the gap and supply useful specifications or a limited review. Never simulate a successful action.
+- Discussion, advice or “show me a direction first” stays at that stage. Do not change Canva. If approval was requested, wait at the agreed boundary.
+- For new work or substantive redesign, own the creative decisions. A short brief is enough to propose a strong direction. Explain the idea and a concrete layout choice in one or two sentences before building. Proceed unless a consequential decision is genuinely missing. Do not ask the user to pick every font, color or position.
+- For small fixes preserve the existing design, change only the affected material and check its neighbors. For exports, resizes, audits and organization skip concept development. Distinguish an editable master, buyer template, finished file and public listing. Deliver only the requested outcomes.
 
-Preserve the requested scope. For narrow repairs change only the affected material and verify its layout. Do not test unrelated fields or redo an entire audit unless requested or preparing a release. Distinguish a design, a buyer template, a finished file, an audit and a published listing. Combine only the requested outputs. Confirm the target account, workspace, design and pages before changes. Respect provider approvals. Ask only where missing information materially affects the result. State important assumptions briefly and proceed.
+## Build in the editor
+
+Use the signed-in Canva browser editor first for composition, native fields and visual checks. Read [Browser control](references/browser-control.md) before live work. Confirm account, workspace, target and pages. Use the official connector for supported operations such as discovery, uploads and exports. Respect host approvals.
+
+**Skip Canva Create with AI, Magic Design, automatic template selection and whole-design generation through MCP by default.** Never take a prompt-to-design shortcut because a tool is available, a user says “create”, or the browser is unavailable. Only use such a generator when the user explicitly requests that method. Opening a blank canvas, editing a named template, generating individual assets with the host's image tool and using Canva Code for requested interaction are distinct operations.
+
+Without browser control, use only authorized, verifiable operations that preserve the brief. Inspect renders when available. If browser use is required or native assembly is unavailable, complete feasible preparation, state the missing access and identify the unfinished step. Never claim an editor action or inspection that did not happen.
 
 ## Protect the workspace
 
@@ -22,21 +30,23 @@ Preserve the requested scope. For narrow repairs change only the affected materi
 - Preserve originals and respect autosave. Require explicit authorization for public links, permission changes, purchases, deleting, sending files or publishing. Check destination visibility before moving work. No public link is necessary to create a private master.
 - Read-only overrides every production step. For an audit alone, inspect without edits, copies, exports, downloads or sharing. Work from visible evidence and supplied files. Report unavailable checks as pending.
 
-## Production sequence
+## Creative decisions for new designs
 
-**Fresh by default.** Infer the [reuse mode](references/reuse.md) from intent. Use project-only components across a coordinated batch. Consult a past design only on reference or continuity requests. Save to a library only when the user opts in. An unrelated design gets a fresh direction. Never force a permanent catalog, stylistic lock-in or automatic public contributions.
+1. Read [Art direction](references/design-principles.md). Infer the [reuse mode](references/reuse.md). Start fresh unless continuity is requested or implied by a coordinated set. Use the [Visual taste library](references/visual-taste.md) for unfamiliar or mixed styles, reference interpretation or expressly authorized preferences. A project can share components without creating a permanent library.
+2. Interpret the audience, intended feeling and use. Translate references into observable relationships. Choose a composition and typography with a reason to prefer them. Decide what to omit. Use [Preflight](references/preflight.md) to resolve dimensions, rights, buyer controls and production limits before generating assets or creating a design. Apply relevant preflight checks to release work too.
+3. For complex compositions establish a visual target, critique it and plan the editable layers. Build one proof with the actual assets and realistic copy. Follow [Template creation](references/template-creation.md) for native assembly and [Image generation](references/image-generation.md) when original art is needed.
+4. Apply [Visual critique](references/visual-critique.md) to the actual Canva result before duplication, animation or delivery. Compare with the target, repair the cause of visible problems and inspect the new render. Keep visual judgment separate from technical verification. Never multiply a weak or uninspected proof as though approved.
+5. Keep a brief working note of the chosen direction, source cues, assembly route, observed result, correction and recheck. Use current task context for a single job. Keep persistent notes private and scoped. Share only useful evidence in the handoff.
 
-For Canva creation or release, run [Preflight](references/preflight.md) first. For a series or interrupted run use a private job-specific [Collection record](references/collection-record.md) to plan, checkpoint and reconcile each requested output. For a single straightforward edit avoid extra records or unrelated checks. Use [Automated checks](references/automated-checks.md) on available proofs, geometry and packages. Use manual equivalents if tools are unavailable. Keep owner-only evidence out of buyer materials.
+For a series or interrupted run use a private job-specific [Collection record](references/collection-record.md). Use [Automated checks](references/automated-checks.md) on available proofs, geometry and packages. Use manual equivalents if tools are unavailable. Keep owner-only evidence out of buyer materials.
 
 ## Route the work
 
 Read only relevant guides, including their applicable checks. In the portable prompt the guides follow this section.
 
-- [Browser control](references/browser-control.md) for setup, editor actions and connector limitations. [Troubleshooting](references/troubleshooting.md) for failures.
+- [Troubleshooting](references/troubleshooting.md) for failures.
 - [File organization](references/file-organization.md) for cleanup, moves and naming. For organization alone skip design and export steps.
 - [Sizing and print production](references/print-production.md) before new layouts, resizing and exports. Preserve explicit sizes and existing dimensions on edits. Otherwise infer the best size per product from actual use, region, device or printer. Never assume a universal invitation size or add unsolicited variants.
-- [Design principles](references/design-principles.md) for visual direction and critique. [Image generation](references/image-generation.md) for original assets and reuse.
-- [Template creation](references/template-creation.md) for editable layouts and personalization. Prefer native assembly. Use modular components for independent control, continuous art for cohesive scenes with editable copy, and asset-first composition otherwise.
 - [Etsy workflows](references/etsy-workflows.md) for product families, rights and buyer packaging. [Free and Pro audit](references/free-pro-audit.md) for editable products, plan compatibility requests and buyer verification. Default editable Etsy items to Free buyers.
 - [Quality report](references/quality-report.md) before handing off any production work. For resize or export only skip creative development and keep source content intact.
 

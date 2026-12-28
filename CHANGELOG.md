@@ -1,5 +1,13 @@
 # Change history
 
+## 3.1.0
+
+- Make browser assembly the default. Skip whole-design AI generation and automatic template selection in both the editor and connector unless explicitly requested.
+- Develop a direction from short briefs, interpret visual references and compare complex layouts to a visual target. Keep narrow edits and read-only critiques focused.
+- Review the actual rendered proof and recheck fixes before scaling. Distinguish appearance from editability and buyer verification.
+- Add twelve visual approaches and optional private, scoped feedback notes. Existing asset catalogs and project records stay separate.
+- Refresh the portable chat edition. No new dependencies or data migration required.
+
 ## 3.0.0
 
 - Start new work fresh. Reuse within a job, follow a specific reference or maintain an optional private index on request.

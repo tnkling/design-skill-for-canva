@@ -12,7 +12,7 @@ Combine approaches where needed, e.g. a continuous sky behind separately movable
 
 ## Prefer native composition
 
-Build the first proof in Canva with the real uploaded artwork. Position the background, reusable components and native text separately. Check frames, transparency, grouping and stack order. Lock only intended fixed layers. Check one complete layout before duplicating. Never use a flattened mockup as the editable product.
+Build the first editable proof in the Canva browser editor with the real assets. Map the concept to the page using visible artwork bounds, baseline positions and stacking order. Set the largest masses and the actual title first, then add secondary information and details. Position the background, reusable components and native text separately. Check frames, transparency, grouping and stack order. Lock only intended fixed layers. Critique a complete deselected layout against the concept and inspect any repair before duplicating. Never use a flattened mockup as the editable product.
 
 Define a field map before assembly. Each independently customizable value should have its own native box. For example, keep date, time, venue, address, name and RSVP separate even when they look like a single paragraph. Group related boxes only if each remains easy to select. A single combined field is appropriate when the brief explicitly calls for editing it as a unit. Use guides, width and paragraph alignment so replacements grow in the intended direction.
 

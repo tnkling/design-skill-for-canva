@@ -1,5 +1,7 @@
 # Plan and reuse artwork
 
+Use the host's image generator for purpose-built assets or a private visual concept. Do not send the design brief to Canva's whole-design generator by default. A rendered concept guides proportions. For editable work recreate its layout with native controls and actual production artwork. A new generation may drift, so preserve the approved production assets and compare their appearance in the editor. If the source contains baked-in words, obtain a clean artwork layer before setting live type. Never cover old wording with an opaque patch that a buyer could move.
+
 - Follow the chosen reuse mode. For fresh designs use only current supplied inputs and create new supporting assets. For a matching set reuse exact approved assets. Check rights, intrinsic pixel dimensions, intended placement size and required crop before generating new work. For printed art use the sizing guide.
 - Prepare an asset brief with subject, pose, palette, light, medium, aspect ratio, orientation, negative space, texture, clear edges and intended position. Keep buyer-editable wording out of generated images. Omit customer information. Use the host's image generator with authorized inputs only.
 - For a cutout, request real transparency and a complete silhouette with padding. Inspect against light and dark surfaces for halos or a baked checkerboard. For a continuous scene, specify quiet areas proportional to actual text blocks. Check contrast, edge crops, anatomy, unwanted lettering and visible artifacts at final scale.

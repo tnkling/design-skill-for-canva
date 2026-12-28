@@ -1,4 +1,4 @@
 interface:
   display_name: "Design Skill for Canva"
-  short_description: "Create Canva designs, personalized sets and interactive proofs"
-  default_prompt: "Use $design-skill-for-canva to create an editable Etsy product in Canva, choose dimensions for its intended use and check the buyer experience."
+  short_description: "Art-direct, build and critique editable designs in Canva"
+  default_prompt: "Use $design-skill-for-canva to turn my brief into an editable Canva design, choose a creative direction and refine the result in the editor."

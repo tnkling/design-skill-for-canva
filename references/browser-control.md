@@ -1,5 +1,11 @@
 # Operate Canva
 
+For new work, open a blank design at the chosen dimensions in the editor. For existing work, open only the specified source or authorized copy. Use native controls for geometry, typography, stacking, frames and links. A prompt box on the home screen is not a blank canvas. Do not select a suggested design or generate a layout unless explicitly asked to use that method.
+
+Judge connector operations by their effect. Skip whole-design generation, generation jobs, automatic template matching and converting generated candidates to editable designs by default, including operations named generate-design or similar. A tool labeled “create” may open a blank canvas or generate a finished design. Verify its behavior before using it. Preserve user-selected templates, data autofill into a specified layout, asset uploads and authorized changes to existing pages. Canva Code is scoped to the requested interactive element.
+
+If browser access fails, continue with supported non-generative work when it meets the user's requirements. Never silently switch a browser-only job to connector editing. When the only available creation tool generates an entire layout, prepare the copy, layer plan and any requested accessible assets, then state the missing editor step. Do not claim a concept is a saved Canva document.
+
 For setup questions, explain the steps below without opening or editing a project. For production, check the tools actually available before asking the user to do anything.
 
 1. The user can attach these instructions or invoke the installed skill, then name the task, target team or design, intended buyer plan and output. Default editable Etsy products to Canva Free buyers. Ask only for missing details that affect access or delivery.

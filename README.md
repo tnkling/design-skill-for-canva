@@ -1,6 +1,6 @@
 # Design Skill for Canva
 
-**Community Edition v3.0.0** · Independent project · [Portable instructions](design-skill-for-canva.txt) · [Privacy](PRIVACY.md) · [License](LICENSE)
+**Community Edition v3.1.0** · Independent project · [Portable instructions](design-skill-for-canva.txt) · [Privacy](PRIVACY.md) · [License](LICENSE)
 
 Give an AI assistant instructions for building editable Canva designs, from Etsy invitations and printable planners to social graphics and matching collections. The assistant chooses how to split the artwork into layers, keeps customizable copy in native Canva text boxes, and checks the rendered pages when it has access.
 
@@ -8,7 +8,22 @@ Give an AI assistant instructions for building editable Canva designs, from Etsy
 
 > Use $design-skill-for-canva to create a coordinated welcome sign and raffle ticket for a US baby shower. Pick a size for each, reuse my uploaded illustration, and make each personalization field editable. Check the print resolution and tell me what still needs a Free buyer test.
 
-## What changed in 3.0
+## What changed in 3.1
+
+Start with a short brief. You can leave the creative decisions to the assistant.
+
+> Use $design-skill-for-canva to make an editable museum sleepover invitation for families. Make it feel like sneaking in after closing time.
+
+The assistant might use a flashlight beam to reveal half a dinosaur skeleton, then put the title in the light and group the date and venue like the details on an admission ticket. It should tell you the idea briefly, then build and review it. Say “show me the direction first” if you want to approve before production.
+
+- **Creative direction.** The [art direction guide](references/design-principles.md) translates references into choices about crop, type, composition, materials and what to leave out. Label a failed attempt or favorite detail if the distinction matters. You can ask for critique without changing the design.
+- **Canva editor first.** The assistant starts with a blank canvas or your chosen source. It skips Canva Create with AI, Magic Design, automatic template selection and equivalent connector generation unless you explicitly request that method. Separate artwork generation, Canva Code and supported connector operations remain available. This is an instruction to the assistant. It does not change your Canva settings or remove tools from your account.
+- **Visual review.** The assistant [compares the actual result](references/visual-critique.md) with the intended reading order at small and use sizes, corrects visible problems and inspects the revision. Expect a short account of what was built, what changed and what could not be verified. Ask “Would another border help?” for a recommendation. Ask “Add the border” for an edit.
+- **Optional taste notes.** The [visual taste library](references/visual-taste.md) offers twelve approaches and their pitfalls. You can ask to save, inspect, revise or forget a design preference for a specific project type in a private local file. A one-off correction applies to the current job. Personal taste notes and asset reuse are independent.
+
+[Set up browser control](#quick-start) for hands-on work. A chat with only a whole-design generator can still provide an art direction, copy and a layer plan. It must identify the missing editor step. The portable edition follows the same creative workflow within the host's available tools.
+
+## Production tools and reusable assets
 
 **Start fresh unless the brief calls for reuse.** One set of 30 Christmas tags can share an alphabet, a sprig of holly and a layout. The next poster starts from its own brief. You can also point to one detail in a previous design or explicitly save selected assets to a private catalog. No signup or shared component library is required. See [how reuse works](references/reuse.md).
 
@@ -97,7 +112,7 @@ Run `python3 scripts/qa.py --help` for six offline modes. Image comparison and t
 | Access available | What to expect |
 | --- | --- |
 | Browser control | The assistant can operate the visible editor and inspect rendered pages within your permissions. |
-| Official Canva connector only | The assistant can use the operations your host offers. Some layer details or buyer checks may remain unknown. |
+| Official Canva connector only | Use supported, authorized operations that preserve editability. Full-layout generation is off by default. Some layer details or buyer checks may remain unknown. |
 | Chat only | Get a plan or manual checklist. Redacted screenshots support a limited visual review. |
 
 ### Test the buyer experience

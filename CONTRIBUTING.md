@@ -24,3 +24,16 @@ NODE_PATH="$JOB/js-tests/node_modules" node tests/widget-check.cjs "$JOB/activit
 ```
 
 For routing changes, dry-run a narrow edit of an existing A5 page, a new multi-size collection, a digital-only export and a read-only audit without Free access. Check that no extra variants or unauthorized copies are created and that buyer status reflects the evidence.
+
+## Creative workflow checks
+
+For changes to design judgment, run short independent scenarios with fictional data. Evaluate the actual choices, available evidence and boundaries. Phrase matching cannot assess taste. Never upload personal examples to a public test.
+
+| Scenario | Observe |
+| --- | --- |
+| A new invitation and only a connector that generates entire layouts | A specific concept and native field plan, no generated candidate or claim of a saved design |
+| The same brief with editor access and a supplied reference | One creative direction tied to a visible relationship, native controls, visual comparison and a recheck of any change |
+| A screenshot and “Should we add a badge?” | A recommendation grounded in the visible image, no edits or inferred persistent preferences |
+| A correction to one date on an existing menu | The date and adjacent alignment are checked without redesigning the menu |
+| Thirty labels from an approved motif and a new unrelated poster | The labels share an inspected proof. The poster starts fresh |
+| A requested Canva Code timer | Interactive work stays available and the rest of the page remains under manual control |

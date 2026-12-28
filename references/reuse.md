@@ -1,5 +1,7 @@
 # Choose how much to reuse
 
+Asset reuse and private style preferences have separate permissions. A request to save a component grants no permission to profile the user's taste. Consult the visual taste guide only for relevant design principles or authorized preference notes.
+
 Use the narrowest scope that satisfies the brief. Never require a catalog, stable artistic identity, subscription or sign-in to the project. The user's Canva permissions still apply.
 
 | Request | Mode | What to do |

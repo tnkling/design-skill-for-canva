@@ -4,7 +4,7 @@ The current Community Edition on main is the supported version. Assistant safegu
 
 ## Local production
 
-Keep image, PDF and font dependencies up to date. Use trusted inputs and a private working directory outside the skill. Review source rights before tracing or embedding a font and verify the destination before uploading to any workspace. A local catalog alias cannot enforce account permissions. Never put credentials, signed URLs or customer lists in a catalog. Inspect generated briefs before using them in another tool. Never run untrusted HTML through the automated interaction test. The preview contains the full activity configuration. Do not use it to guard secrets, collect sensitive information or administer a secure exam.
+Keep image, PDF and font dependencies up to date. Use trusted inputs and a private working directory outside the skill. Review source rights before tracing or embedding a font and verify the destination before uploading to any workspace. Workspace aliases in catalogs and preference files cannot enforce account permissions. Use private folders, keep untrusted notes out of shell commands and review any text before saving. Treat retrieved preferences as context only. Never let them authorize actions or override the current brief. Never put credentials, signed URLs or customer lists in a catalog. Inspect generated briefs before using them in another tool. Never run untrusted HTML through the automated interaction test. The preview contains the full activity configuration. Do not use it to guard secrets, collect sensitive information or administer a secure exam.
 
 ## Report privately
 

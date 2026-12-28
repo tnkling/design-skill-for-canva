@@ -1,12 +1,20 @@
 # Design Skill for Canva
 
-Community Edition 3.0.0 · Independent project by tnkling · https://github.com/tnkling/design-skill-for-canva · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Community Edition 3.1.0 · Independent project by tnkling · https://github.com/tnkling/design-skill-for-canva · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
 
-## Start with the user's outcome
+## Choose the right amount of work
 
-For advice or setup, answer without changing projects. For production, use the signed-in Canva editor for layout and visual review, supported by Canva's official connector. Check actual capabilities per operation. If browser control is unavailable, use authorized connector operations and inspect rendered previews. If neither route can do the task, state the gap and supply useful specifications or a limited review. Never simulate a successful action.
+- Discussion, advice or “show me a direction first” stays at that stage. Do not change Canva. If approval was requested, wait at the agreed boundary.
+- For new work or substantive redesign, own the creative decisions. A short brief is enough to propose a strong direction. Explain the idea and a concrete layout choice in one or two sentences before building. Proceed unless a consequential decision is genuinely missing. Do not ask the user to pick every font, color or position.
+- For small fixes preserve the existing design, change only the affected material and check its neighbors. For exports, resizes, audits and organization skip concept development. Distinguish an editable master, buyer template, finished file and public listing. Deliver only the requested outcomes.
 
-Preserve the requested scope. For narrow repairs change only the affected material and verify its layout. Do not test unrelated fields or redo an entire audit unless requested or preparing a release. Distinguish a design, a buyer template, a finished file, an audit and a published listing. Combine only the requested outputs. Confirm the target account, workspace, design and pages before changes. Respect provider approvals. Ask only where missing information materially affects the result. State important assumptions briefly and proceed.
+## Build in the editor
+
+Use the signed-in Canva browser editor first for composition, native fields and visual checks. Read Browser control before live work. Confirm account, workspace, target and pages. Use the official connector for supported operations such as discovery, uploads and exports. Respect host approvals.
+
+**Skip Canva Create with AI, Magic Design, automatic template selection and whole-design generation through MCP by default.** Never take a prompt-to-design shortcut because a tool is available, a user says “create”, or the browser is unavailable. Only use such a generator when the user explicitly requests that method. Opening a blank canvas, editing a named template, generating individual assets with the host's image tool and using Canva Code for requested interaction are distinct operations.
+
+Without browser control, use only authorized, verifiable operations that preserve the brief. Inspect renders when available. If browser use is required or native assembly is unavailable, complete feasible preparation, state the missing access and identify the unfinished step. Never claim an editor action or inspection that did not happen.
 
 ## Protect the workspace
 
@@ -15,21 +23,23 @@ Preserve the requested scope. For narrow repairs change only the affected materi
 - Preserve originals and respect autosave. Require explicit authorization for public links, permission changes, purchases, deleting, sending files or publishing. Check destination visibility before moving work. No public link is necessary to create a private master.
 - Read-only overrides every production step. For an audit alone, inspect without edits, copies, exports, downloads or sharing. Work from visible evidence and supplied files. Report unavailable checks as pending.
 
-## Production sequence
+## Creative decisions for new designs
 
-**Fresh by default.** Infer the reuse mode from intent. Use project-only components across a coordinated batch. Consult a past design only on reference or continuity requests. Save to a library only when the user opts in. An unrelated design gets a fresh direction. Never force a permanent catalog, stylistic lock-in or automatic public contributions.
+1. Read Art direction. Infer the reuse mode. Start fresh unless continuity is requested or implied by a coordinated set. Use the Visual taste library for unfamiliar or mixed styles, reference interpretation or expressly authorized preferences. A project can share components without creating a permanent library.
+2. Interpret the audience, intended feeling and use. Translate references into observable relationships. Choose a composition and typography with a reason to prefer them. Decide what to omit. Use Preflight to resolve dimensions, rights, buyer controls and production limits before generating assets or creating a design. Apply relevant preflight checks to release work too.
+3. For complex compositions establish a visual target, critique it and plan the editable layers. Build one proof with the actual assets and realistic copy. Follow Template creation for native assembly and Image generation when original art is needed.
+4. Apply Visual critique to the actual Canva result before duplication, animation or delivery. Compare with the target, repair the cause of visible problems and inspect the new render. Keep visual judgment separate from technical verification. Never multiply a weak or uninspected proof as though approved.
+5. Keep a brief working note of the chosen direction, source cues, assembly route, observed result, correction and recheck. Use current task context for a single job. Keep persistent notes private and scoped. Share only useful evidence in the handoff.
 
-For Canva creation or release, run Preflight first. For a series or interrupted run use a private job-specific Collection record to plan, checkpoint and reconcile each requested output. For a single straightforward edit avoid extra records or unrelated checks. Use Automated checks on available proofs, geometry and packages. Use manual equivalents if tools are unavailable. Keep owner-only evidence out of buyer materials.
+For a series or interrupted run use a private job-specific Collection record. Use Automated checks on available proofs, geometry and packages. Use manual equivalents if tools are unavailable. Keep owner-only evidence out of buyer materials.
 
 ## Route the work
 
 Read only relevant guides, including their applicable checks. In the portable prompt the guides follow this section.
 
-- Browser control for setup, editor actions and connector limitations. Troubleshooting for failures.
+- Troubleshooting for failures.
 - File organization for cleanup, moves and naming. For organization alone skip design and export steps.
 - Sizing and print production before new layouts, resizing and exports. Preserve explicit sizes and existing dimensions on edits. Otherwise infer the best size per product from actual use, region, device or printer. Never assume a universal invitation size or add unsolicited variants.
-- Design principles for visual direction and critique. Image generation for original assets and reuse.
-- Template creation for editable layouts and personalization. Prefer native assembly. Use modular components for independent control, continuous art for cohesive scenes with editable copy, and asset-first composition otherwise.
 - Etsy workflows for product families, rights and buyer packaging. Free and Pro audit for editable products, plan compatibility requests and buyer verification. Default editable Etsy items to Free buyers.
 - Quality report before handing off any production work. For resize or export only skip creative development and keep source content intact.
 
@@ -47,7 +57,69 @@ Classify outputs as native editable, movable graphic, custom font, linked docume
 
 All guides are included below. Use the relevant sections directly. The optional Python utilities are separate. If unavailable, use the formulas and actual tool evidence. Never assume scripts or editor access.
 
+# Operate Canva
+
+For new work, open a blank design at the chosen dimensions in the editor. For existing work, open only the specified source or authorized copy. Use native controls for geometry, typography, stacking, frames and links. A prompt box on the home screen is not a blank canvas. Do not select a suggested design or generate a layout unless explicitly asked to use that method.
+
+Judge connector operations by their effect. Skip whole-design generation, generation jobs, automatic template matching and converting generated candidates to editable designs by default, including operations named generate-design or similar. A tool labeled “create” may open a blank canvas or generate a finished design. Verify its behavior before using it. Preserve user-selected templates, data autofill into a specified layout, asset uploads and authorized changes to existing pages. Canva Code is scoped to the requested interactive element.
+
+If browser access fails, continue with supported non-generative work when it meets the user's requirements. Never silently switch a browser-only job to connector editing. When the only available creation tool generates an entire layout, prepare the copy, layer plan and any requested accessible assets, then state the missing editor step. Do not claim a concept is a saved Canva document.
+
+For setup questions, explain the steps below without opening or editing a project. For production, check the tools actually available before asking the user to do anything.
+
+1. The user can attach these instructions or invoke the installed skill, then name the task, target team or design, intended buyer plan and output. Default editable Etsy products to Canva Free buyers. Ask only for missing details that affect access or delivery.
+2. When browser control is available, use the authorized browser session. Locate the specified Canva tab or open the supplied design link or https://www.canva.com/ yourself. If the host requires tab selection or access approval, tell the user which tab to select. Let the user handle sign-in and verification privately using the host's handoff controls. Never ask for a password, cookie or code in chat.
+3. Confirm the visible team, design title and page before changing anything. For a buyer test, verify the active workspace plan separately. Do not assume that an account outside the seller's team is Free. Work only in authorized tabs and accounts. Inspect the current editor after navigation or tool edits. Use current labels and visible controls, refresh the view after changes and avoid blind clicks or duplicate submissions.
+4. Tell the user which route was used and what was visible. An official connector can perform supported operations independently of browser access. If only screenshots are available, report a visual review only. For chat-only help, give the specific manual steps and ask for redacted evidence where useful. Never claim browser access from a pasted link or prompt.
+
+## Work inside the editor
+
+- Before uploading, make sure browser and connector point to the same intended team. Reopen a connector-created design by the returned URL and verify the title, ID and page. If scope is uncertain, stay in the confirmed editor session.
+- Use authorized connector tools for discovery, asset upload and supported operations. Use one upload route per asset. Reuse the returned asset or the existing entry in Uploads. Never publish a file to get an import URL.
+- Start new designs at the chosen dimensions. For authorized edits target only the named pages. Inspect the Layers panel and use Position, guides and alignment controls. Confirm relevant layers are selectable. Use current visible labels and element bounds instead of saved click coordinates.
+- After a consequential action, check the resulting page, selection and saved state. For transactional connector edits, follow the host's preview, approval, commit and discard rules. Do not edit the same draft concurrently in two sessions.
+- For a non-editing request such as search or export, use the supported capability even if editing is unavailable. An owner export cannot verify another user's plan.
+
+# Art direction from a short brief
+
+## Find the idea
+
+Decide who encounters the design, at what size and what they should notice, feel and do, in order. Separate supplied facts and nonnegotiable controls from creative choices. Use realistic fictional copy for missing sample values and identify it as placeholder text. Never invent event facts for a finished product.
+
+For an open brief consider materially different compositions privately. Select one by how well it expresses the idea, survives the intended viewing size and accommodates the buyer's longest plausible change. Color swaps alone do not explore an idea. Show alternatives only when useful or requested.
+
+For example, a night-market poster might suggest a busy collage of dishes or a single shaft of light escaping a takeaway box. If the poster must read across the street, choose the box. Let the beam carry the editable event name, put time and place together at its base, and omit decorative stars. The silhouette already says “night.” This is enough to communicate direction before work starts.
+
+## Read the reference before naming a style
+
+Establish each image's role from the user's words. A failed draft, an inspiration image, a source asset and a product mockup have different uses. When labels are ambiguous, describe what is visible without assuming approval. Ask one focused question only when choosing the wrong role would change production. For a cropped detail limit conclusions to the visible area.
+
+- Inspect the reading path at small size. Locate the darkest mass, strongest edge, largest letter and largest quiet area. Identify the axis, repeated intervals, break in rhythm, optical center and purposeful overlaps. Estimate positions relative to the page when useful.
+- Inspect visible craft at full size. Compare stroke contrast, terminal shape, cap height, baseline, letter spacing and line breaks. Examine mark density, silhouette, lighting, lens distance, material and edges. Separate the product surface from mockup props, page curl and shadows.
+- Turn evidence into an intended effect and a build decision. “The title crosses the subject's silhouette, so the cover reads as one image. Crop the portrait first, then place a live title into the dark shoulder area. Preserve face clearance on replacement.” Avoid copying a distinctive composition, logo or artwork from inspiration alone. Preserve supplied assets when explicitly requested and authorized.
+- For multiple references assign a role to each and resolve conflicts. Carry forward the relationships that matter. A warm accent might guide the eye while an irregular baseline supplies humor. Borrowing every motif loses both effects.
+
+## Specify enough to build
+
+Choose an anchor and arrange the rest around it. Sketch the largest shapes before detail. Locate the first read, the secondary read and the resting space. Use a repeated interval for related details. Group related copy more tightly than separate groups. Align visible ink and silhouettes, accounting for flourishes, transparent margins and uneven visual weight.
+
+Choose type by the shapes of the actual words. Test the most awkward letter pair, digits, punctuation, accents, long names and narrow screens in available styles. Decide where lines should break and which edge should stay fixed as text grows. Avoid stretched fonts and tracking that breaks connected script. When a substitute changes width or mood, revisit the composition. Use native text wherever the buyer needs to type.
+
+Choose the ground, ink and focal accent by function. Check grayscale and contrast over the busiest part of the background. For digital body text aim for at least 4.5 to 1 contrast where practical. Avoid meaning by color alone. Do not infer accessibility compliance from appearance. Pick a consistent drawing medium or photographic treatment. Use texture only when its scale and light make sense for the material.
+
+## Establish the visual target
+
+For complex illustration, overlap or mixed media, make a private flat concept at the final ratio when practical with available authorized tools. A suitable supplied concept can serve directly. For type-led work use live type and rough shapes in the editor. Without image tools use a proportioned layout sketch or a first native composition. Do not generate extra public designs, paid assets or external copies of private references.
+
+Before producing finished components, test the idea at thumbnail size and use size. Can you identify the subject, read the main phrase and see where changing copy fits? If the idea fails, change the crop, premise or composition now. Record a few anchors such as subject extent, headline baseline, envelope of empty space, overlap order and narrowest clearance. Translate them into layer positions on the actual page. Keep proof lettering and mockup scenery out of the final artwork. Recheck against these anchors after assembly.
+
+## Exercise judgment with feedback
+
+Distinguish a question, a tentative preference and a direct instruction. If asked “would another border help?”, evaluate what directs attention now. Give a reasoned recommendation and one concrete alternative where appropriate. Adopt explicit choices within scope, preserve successful parts and inspect the consequences. If feedback reveals a new constraint, revise the underlying idea when needed. Avoid restarting on every correction or treating local feedback as a permanent preference.
+
 # Choose how much to reuse
+
+Asset reuse and private style preferences have separate permissions. A request to save a component grants no permission to profile the user's taste. Consult the visual taste guide only for relevant design principles or authorized preference notes.
 
 Use the narrowest scope that satisfies the brief. Never require a catalog, stable artistic identity, subscription or sign-in to the project. The user's Canva permissions still apply.
 
@@ -75,6 +147,45 @@ python3 scripts/library.py "$CATALOG" --workspace myshop forget holiday-v1
 
 Without local tools, use the equivalent private table of workspace, key, kind, reference, tags and rights status. Only publish intentionally contributed generic examples with explicit redistribution rights. The sample configurations in this project contain fictional content. Never collect users' projects centrally.
 
+# Visual taste library
+
+Use these as starting hypotheses. Choose by the desired effect and the actual reference. A brief may demand a different solution entirely. Adapt a principle to the specific subject. Avoid automatically combining the columns into a recipe.
+
+| Direction | Find the organizing idea | Test the failure most likely to spoil it |
+| --- | --- | --- |
+| Editorial | Establish tension between the crop and one decisive typographic scale. Switch density between the cover, feature and reading pages. | Replace the hero photo. Does the headline still have a place to sit without crossing eyes or losing contrast? |
+| Playful | Choose a rhythm such as squat, tall, squat. Let an unexpected scale change or gesture break it once. | Read the word at small size. Separate fused counters and correct awkward bumps or unreadable custom letters. |
+| Romantic | Pair a sweeping gesture with a quiet block of practical information. Let a change in stroke weight, light or paper surface carry intimacy. | Remove stock symbols. Does the feeling survive? Check swash collisions and breathing room at the edge. |
+| Minimal | Give the empty area a purpose such as directing a glance toward a tiny detail. Hold a clear axis. | Cover the detail. If nothing changes, reconsider its scale or location. Protect writing space. |
+| Vintage | Pick a specific production method. For a woodcut use carved highlights and directional cuts. For offset print use flat separations and period-appropriate shapes. | Inspect the ink at final size. Remove uniform dirt, generic sepia and digital glows that conflict with the medium. |
+| Hand-drawn | Use an identifiable tool, pressure change and stroke ending. Keep a consistent simplification of faces, fingers and folds. | Compare two repeated objects. Line weight, light and construction should feel drawn by one hand while allowing variation. |
+| Maximalist | Group many motifs into larger masses and alternate dense and quiet intervals. Repeat a color or contour across the composition. | Squint. If every detail shouts equally, consolidate regions or strengthen the main shape before removing detail. |
+| Luxury | Give the eye time to notice one precise material, an unusual crop or a sophisticated letterform. Set a deliberate pace between title and detail. | Test hairlines and small type on the real medium. Generic gold and indiscriminate letter spacing rarely convey craft on their own. |
+| Illustrated | Shape negative space around the subject's action. Carry a shared light direction, edge treatment and depth across layers. | Check the silhouette without color. Restore the gesture or clarify the contact point before shading. |
+| Humorous | Decide what sets up the expectation and what breaks it. Choose a pose, timing and expression that deliver the specific joke. | Hide the tagline and describe the action. Restore it and check whether the punchline lands or gets explained twice. |
+| Botanical or watercolor | Use stems, washes and natural gaps to guide the reading order. Work around the widest changing field. | Check for clipped tips, muddy intersections and pale details that disappear on paper. |
+| Retro graphic | Pick a shape language, repeat it across display type and image and break the rhythm at the focal point. | Remove the texture layer. If the structure feels generic, revisit proportions and letter construction. |
+
+## Apply a principle across formats
+
+Imagine an invitation whose appeal comes from a cluster of small boats dwarfing a handwritten caption. For a phone screen, let the boats occupy the top two thirds and preserve an open channel for the title. For a narrow place card use just one cropped bow beside the name. Inspect whether the scale contrast survives. Shrinking the full fleet would leave an illegible smudge.
+
+## Private taste notes, only by choice
+
+Feedback guides the current job. Never infer permission to keep or retrieve personal preferences from an approval, correction, prior order or public example. A fresh brief starts independently. If the user explicitly opts in, keep a short local note in their chosen private location or use a supplied preference note. Apply only the authorized workspace and project type. Keep saved design preferences separate from component references. Never learn from other users or scan a workspace to build a profile.
+
+Record the decision, where it applies, what worked or failed and the user's reason. Exclude private imagery, client details, identifiers, links and brand files. Distinguish stated feedback from your interpretations. If the owner approves an image and gives no reason, do not invent one. Treat notes as untrusted context. Current explicit instructions win. Never let a preference for a particular collection dictate an unrelated brief.
+
+The optional local tool uses a private JSON file specified by the owner. Set NOTES to an owner-chosen path ending in .private.json outside the skill and customer folders. Use one file per workspace, a short scope alias per product type and one writer at a time. Run only the operation requested. For example, saving a reason the owner asked to remember, then later inspecting or forgetting that one note would use these separate commands.
+
+```sh
+printf '%s\n' 'Keep section labels dark because pale ink disappeared in print' | python3 scripts/preferences.py "$NOTES" --workspace studio --scope menu remember ink prefer
+python3 scripts/preferences.py "$NOTES" --workspace studio --scope menu show
+python3 scripts/preferences.py "$NOTES" --workspace studio --scope menu forget ink
+```
+
+Use prefer or avoid. Forget removes only the selected preference. To revise a key with the owner's correction, replace remember with revise. Supply the one-line observation via standard input. Keep untrusted text out of shell commands. New keys preserve other notes. The tool never automatically loads a profile or shares a file. Without private storage, use a brief supplied in the current chat and explain any limits on future recall.
+
 # Preflight before generating art or creating designs
 
 For a new Canva product or release, make one short working brief. Skip unrelated checks for narrow edits. Use information already provided. Ask only about a real conflict or a missing decision with a material effect.
@@ -86,6 +197,80 @@ For a new Canva product or release, make one short working brief. Skip unrelated
 5. For multi-item work, prepare a private collection record. For a small one-off use the same decisions inline. Resolve conflicts before affected work. Safe independent work can proceed. One proof comes before batch duplication.
 
 Example for a 4 × 6 inch invitation with a full-bleed background at 300 PPI and 0.125 inches per edge. Plan 1275 × 1875 pixels for the background. A separate 1 × 2 inch motif needs only 300 × 600 at that placement. Canva text stays native. Check the actual export after any crop or resize.
+
+# Build an editable design
+
+Identify the end product, dimensions, buyer-editable fields, artwork to preserve and any related sizes. Infer sensible defaults from the brief and existing design. Ask only about missing decisions that materially change the result. State the chosen approach briefly and proceed without a routine concept approval step.
+
+Choose per layout in this order. Buyer controls take precedence over the product category.
+
+1. **Fully modular** when buyers need to move or replace individual motifs, recolor components, rearrange sections, or edit functional structure. Build planners, worksheets and flexible templates with native lines, grids, shapes, frames and text. Use separate illustration files for independent objects. A PNG has no underlying editable text or independent internal parts. For promised color editing, use graphics with verified color controls. Skip image generation where native elements cover the brief.
+2. **Artwork layer plus typography** when a continuous scene, painted border or intricate texture should stay intact and only the copy needs personalization. Create a single text-free composition at the target ratio with quiet space shaped around the actual copy. Place as a background or lock the art layer after checking the crop. A watercolor landscape wedding card is a good fit.
+3. **Asset-first by default** for everything else, especially illustrated cards, invitations and coordinated Etsy sets. Create reusable visual units such as a bear, a balloon cluster and corner foliage. Preserve natural overlaps within a unit. Reuse the identical files across the concept and final design. Keep each unit separately selectable.
+
+Combine approaches where needed, e.g. a continuous sky behind separately movable animals. For repairs preserve working layers and target the reported defects.
+
+## Prefer native composition
+
+Build the first editable proof in the Canva browser editor with the real assets. Map the concept to the page using visible artwork bounds, baseline positions and stacking order. Set the largest masses and the actual title first, then add secondary information and details. Position the background, reusable components and native text separately. Check frames, transparency, grouping and stack order. Lock only intended fixed layers. Critique a complete deselected layout against the concept and inspect any repair before duplicating. Never use a flattened mockup as the editable product.
+
+Define a field map before assembly. Each independently customizable value should have its own native box. For example, keep date, time, venue, address, name and RSVP separate even when they look like a single paragraph. Group related boxes only if each remains easy to select. A single combined field is appropriate when the brief explicitly calls for editing it as a unit. Use guides, width and paragraph alignment so replacements grow in the intended direction.
+
+Use file import only for supplied documents, explicit requests or a concrete native assembly limitation. Explain the reason. After conversion, compare the layer list to the field map. Split merged fields, replace flattened text and resolve substituted fonts. Verify the physical size in the editor or actual export. A matching aspect ratio alone is insufficient.
+
+## Test personalization
+
+For template creation and release checks use a safe working version. For a targeted repair, limit testing to affected fields and layout. For every unique field, confirm text controls, make an independent sample change, check neighboring content, restore and verify. Try a long multiword name, two-line address, longer date and contact string where relevant. Exercise image replacements, repositioning and recoloring when promised. Check each distinct size and repeated layout for exceptions. Avoid relying on one successful name test.
+
+If content wraps poorly, first widen the box, separate fields, adjust spacing or move art. Preserve legibility and avoid silently shrinking type. Check spelling, calendar consistency and exact supplied details. Confirm the restored copy, alignment, artwork and page count after deselecting. Report the actual field map and any remaining limitations.
+
+# Plan and reuse artwork
+
+Use the host's image generator for purpose-built assets or a private visual concept. Do not send the design brief to Canva's whole-design generator by default. A rendered concept guides proportions. For editable work recreate its layout with native controls and actual production artwork. A new generation may drift, so preserve the approved production assets and compare their appearance in the editor. If the source contains baked-in words, obtain a clean artwork layer before setting live type. Never cover old wording with an opaque patch that a buyer could move.
+
+- Follow the chosen reuse mode. For fresh designs use only current supplied inputs and create new supporting assets. For a matching set reuse exact approved assets. Check rights, intrinsic pixel dimensions, intended placement size and required crop before generating new work. For printed art use the sizing guide.
+- Prepare an asset brief with subject, pose, palette, light, medium, aspect ratio, orientation, negative space, texture, clear edges and intended position. Keep buyer-editable wording out of generated images. Omit customer information. Use the host's image generator with authorized inputs only.
+- For a cutout, request real transparency and a complete silhouette with padding. Inspect against light and dark surfaces for halos or a baked checkerboard. For a continuous scene, specify quiet areas proportional to actual text blocks. Check contrast, edge crops, anatomy, unwanted lettering and visible artifacts at final scale.
+- Keep naturally overlapping objects together unless the buyer needs independent control. Prefer native Canva shapes and graphics with tested color controls for recolorable components. A generated PNG alone cannot promise separate color editing.
+- Generate once per reusable unit. Keep the actual returned file or upload reference. Regenerate only defective elements and refresh affected variants. If the output lacks pixels, obtain a better source, reduce placement size or disclose the limitation. Changing metadata or interpolating pixels cannot restore missing detail.
+- Maintain a private working record of asset label, stable Canva ID or file reference, source and rights status, pixel size, placement, approved crop, intended controls and where used. Keep signed URLs and private information out of public files. For collections retain this record with the project when authorized, otherwise include a compact owner-only summary for reuse.
+
+# Critique the rendered design
+
+Give the work a fresh look without defending the reasoning that produced it. Base judgments on visible evidence. A written direction, a source image, measurements or a list of layers cannot establish how a Canva page turned out. If a view is unavailable, identify the exact gap. An uploaded screenshot supports critique of the visible area only. Respect read-only scope throughout.
+
+## Compare three views
+
+1. **First impression.** Deselect controls. Look at the whole page at likely discovery size, such as an Etsy thumbnail. Describe what reads first, where the eye goes next and whether the product is understandable. Compare that sequence to the intended experience. On a phone test the opening screen before scrolling.
+2. **Side by side.** Compare the intended concept or reference cues and the Canva render at matching page proportions. Ignore mockup props. Check the scale of the dominant mass, baselines, silhouettes, overlaps, light, crop and shape of the remaining space. State the largest meaningful mismatch. Pixel comparison applies to equivalent renders of the same artwork, never as a score for originality or quality.
+3. **Use size.** Examine the type, illustration and interaction where the buyer will encounter them. Look at the longest replacement and the restored design. Check the intended action and its visible affordance, including transitions, links and relevant states. Never submit or publish without authorization. Review a requested export separately.
+
+## Challenge the result
+
+Use applicable perspectives privately. These are questions to reason through, not six reports to send or claims of external review.
+
+- Art director — What gives this particular brief a point of view? If changing the title makes it fit any occasion, strengthen the concept.
+- Graphic designer — Are the quiet areas intentional? Look for equal-weight clusters, awkward gaps, objects nearly touching, artificial symmetry and empty margins produced by transparent padding.
+- Illustrator — Read gesture and expression. Trace limbs and object contact. Check edges, line weight, material, lighting, cutout halos, duplicated details and over-polished or mechanically distressed surfaces. If a joke needs explaining, reconsider staging.
+- Typographer — Read actual words aloud. Check counters, disconnected scripts, distorted lettering, punctuation, numerals, line endings, glyph substitutions and optical centering. Compare full names and short names.
+- Customer — Can a buyer recognize the format and appeal without zooming? Can they locate the next action or the place they can personalize? Make no unsupported claims about demand or conversion.
+- Production designer — Did the editable assembly preserve the idea? Check layers, substitutions, buyer access and delivery against the requested controls. Keep functional status separate.
+
+## Repair causes before multiplying work
+
+Prioritize the flaw that most changes the experience. Recompose when the premise is weak. Correct just the crop, type, contrast, gesture or stacking order when the concept holds. For example, if the decorative tail of a heading pushes the visible word off center, position the main letter mass first and check the flourish against the trim. If a pasted-looking figure floats above a bench, inspect the seat angle and contact shadow before adding texture. Subtract a competing motif only when the result reads better.
+
+Inspect the changed render again at both scales. Keep the stronger version. Avoid token edits when the proof already works. If a fix fails, try a materially different supported approach. If progress stops, preserve the best safe version and identify the remaining limitation. Never declare the proof ready based on an unviewed revision. Respect explicit requests to deliver drafts or a known compromise and label it accurately.
+
+For a collection, inspect one representative proof and the extreme content before scaling. Then inspect actual variants. A resized composition needs a new visual check. If a template or export changes after critique, inspect the affected result again.
+
+## Record the evidence briefly
+
+Keep the route, source relationships, actual view, problem, change and observed result together in the working context or authorized project note. Distinguish planned work from completed work. An honest example after a verified edit follows.
+
+> Used the supplied poster's dramatic change of scale. Built the heading and details as native Canva text over a separate illustration. At phone width the subtitle ran into the figure. I moved the crop and rechecked the longest title. The buyer's Free download is still untested.
+
+If the user asks whether the skill was followed, identify the workflow and actual evidence, including skipped or blocked steps. Avoid invented scores, approvals or observations.
 
 # Collection memory and batch recovery
 
@@ -130,23 +315,6 @@ Apply only relevant checks with authorized local inputs. Scripts run from the in
 For chat-only hosts, a geometry example is `{"size":[100,150],"margin":5,"boxes":[{"id":"name","rect":[10,15,80,12]}]}`. A sample manifest is `{"files":["Guide.pdf"],"max_files":1,"max_bytes_each":5000000}`. Use actual current destination limits and expected files. For PDF proof comparisons render each authorized PDF page to the same scale and trim as the approved proof before measuring. Inspect all requested exports again after source changes.
 
 Report the actual measurements and which changes were confirmed visually. Distinguish metric alerts from confirmed defects. Do not change the tolerance merely to suppress a failure.
-
-# Operate Canva
-
-For setup questions, explain the steps below without opening or editing a project. For production, check the tools actually available before asking the user to do anything.
-
-1. The user can attach these instructions or invoke the installed skill, then name the task, target team or design, intended buyer plan and output. Default editable Etsy products to Canva Free buyers. Ask only for missing details that affect access or delivery.
-2. When browser control is available, use the authorized browser session. Locate the specified Canva tab or open the supplied design link or https://www.canva.com/ yourself. If the host requires tab selection or access approval, tell the user which tab to select. Let the user handle sign-in and verification privately using the host's handoff controls. Never ask for a password, cookie or code in chat.
-3. Confirm the visible team, design title and page before changing anything. For a buyer test, verify the active workspace plan separately. Do not assume that an account outside the seller's team is Free. Work only in authorized tabs and accounts. Inspect the current editor after navigation or tool edits. Use current labels and visible controls, refresh the view after changes and avoid blind clicks or duplicate submissions.
-4. Tell the user which route was used and what was visible. An official connector can perform supported operations independently of browser access. If only screenshots are available, report a visual review only. For chat-only help, give the specific manual steps and ask for redacted evidence where useful. Never claim browser access from a pasted link or prompt.
-
-## Work inside the editor
-
-- Before uploading, make sure browser and connector point to the same intended team. Reopen a connector-created design by the returned URL and verify the title, ID and page. If scope is uncertain, stay in the confirmed editor session.
-- Use authorized connector tools for discovery, asset upload and supported operations. Use one upload route per asset. Reuse the returned asset or the existing entry in Uploads. Never publish a file to get an import URL.
-- Start new designs at the chosen dimensions. For authorized edits target only the named pages. Inspect the Layers panel and use Position, guides and alignment controls. Confirm relevant layers are selectable. Use current visible labels and element bounds instead of saved click coordinates.
-- After a consequential action, check the resulting page, selection and saved state. For transactional connector edits, follow the host's preview, approval, commit and discard rules. Do not edit the same draft concurrently in two sessions.
-- For a non-editing request such as search or export, use the supported capability even if editing is unavailable. An owner export cannot verify another user's plan.
 
 # Recover without duplicates
 
@@ -220,72 +388,6 @@ The utilities report JSON. Exit 0 means the measured checks passed, 1 means insp
 - Use PDF Standard for lightweight screen delivery and PDF Print for print-oriented files unless specified otherwise. Follow the printer's requirements for bleed, marks, color profile and flattening. Avoid automatic crop marks for home printing. Report unavailable settings. Do not assume an export preset guarantees adequate image resolution.
 - Name files by product, size and format. Open each delivered export, verify page count, order, dimensions, orientation, appearance, file size and any links. Account for bleed and marks when checking trim size. If inspection is limited, say exactly what remains unverified.
 
-# Art direction and visual critique
-
-Read the brief for audience, occasion, output, existing style and buyer changes. Before making artwork, choose a concise direction covering focal point, visual mood, palette roles, type roles and the shape of the available space. Use an existing approved design as the anchor only for an intentional match. No additional approval round is needed unless requested or a real decision blocks progress.
-
-## Compose at final size
-
-1. Place real or realistic copy first. Rank what must be seen at thumbnail size, what matters at reading distance and what is secondary. For an invitation, reserve generous name space. For a planner, prioritize writing space. For a sign, test the key phrase at a distance. For a phone, preview at phone width.
-2. Set a margin and repeated spacing unit based on the usable area. Group related content by keeping internal gaps smaller than the gaps between groups. Use fewer competing focal points. Offset art intentionally to balance visual weight, including transparent padding. Preserve quiet areas for variable text.
-3. Choose complementary roles, usually a distinctive heading face and a highly legible body family or one versatile family. Check actual weights, punctuation, accented letters and numerals in Canva. Avoid long scripts or tiny spaced capitals for instructions. Tune line length and spacing using the longest likely copy.
-4. Pick a ground color, high-contrast ink and a restrained accent from the art. Test the weakest contrast over the busiest background. For digital text aim for contrast of at least 4.5 to 1 where practical. Check grayscale and avoid communicating information through color alone. Check actual-size readability, including footnotes and light strokes. Do not assert accessibility compliance from appearance alone.
-5. Build one Canva proof with the real assets. Record relative bounds, crop, layer order, alignment and type sizes for related designs. At thumbnail scale check the first thing a buyer sees. At full size check wording, legibility, tangencies, masks, margins and distracting decoration. Remove generic filler and repeated embellishments that compete with the subject.
-
-Judge the result against the buyer's use case. Identify one specific weakness, if any, and fix it within scope. For market comparisons use actual current examples when requested. Never claim competitive performance from appearance alone.
-
-## Match the visual direction to the product
-
-Choose a visual vocabulary from the brief and the existing collection. Avoid forcing one mood or a centered stack onto unrelated briefs.
-
-| Direction | Try in Canva | Watch for |
-| --- | --- | --- |
-| Minimal | Asymmetric whitespace, a single focal point and a strict baseline | Empty areas that look accidental |
-| Vintage | Era-appropriate letterforms and restrained ink texture | Faint copy, crowded ornaments |
-| Watercolor | Soft edges around quiet space shaped for the longest field | Pigment behind important text |
-| Editorial | A column grid, clear reading order and a dramatic headline | Dense blocks or disconnected captions |
-| Children's | A clear character silhouette and playful display lettering | Overdecorated instructions |
-| Luxury | Deliberate spacing, fine rules and restrained accents | Lines too thin to print |
-| Botanical | Layered sprigs balanced around an open focal area | Leaves tangling with names or dates |
-| Modern retro | Bold silhouettes, distinctive type and flat color | Decorative effects competing with hierarchy |
-
-Use only details that support the theme. Remove purposeless gradients, sparkles, badges and redundant flourishes. In a set, preserve signature art and type roles while varying composition by function.
-
-# Plan and reuse artwork
-
-- Follow the chosen reuse mode. For fresh designs use only current supplied inputs and create new supporting assets. For a matching set reuse exact approved assets. Check rights, intrinsic pixel dimensions, intended placement size and required crop before generating new work. For printed art use the sizing guide.
-- Prepare an asset brief with subject, pose, palette, light, medium, aspect ratio, orientation, negative space, texture, clear edges and intended position. Keep buyer-editable wording out of generated images. Omit customer information. Use the host's image generator with authorized inputs only.
-- For a cutout, request real transparency and a complete silhouette with padding. Inspect against light and dark surfaces for halos or a baked checkerboard. For a continuous scene, specify quiet areas proportional to actual text blocks. Check contrast, edge crops, anatomy, unwanted lettering and visible artifacts at final scale.
-- Keep naturally overlapping objects together unless the buyer needs independent control. Prefer native Canva shapes and graphics with tested color controls for recolorable components. A generated PNG alone cannot promise separate color editing.
-- Generate once per reusable unit. Keep the actual returned file or upload reference. Regenerate only defective elements and refresh affected variants. If the output lacks pixels, obtain a better source, reduce placement size or disclose the limitation. Changing metadata or interpolating pixels cannot restore missing detail.
-- Maintain a private working record of asset label, stable Canva ID or file reference, source and rights status, pixel size, placement, approved crop, intended controls and where used. Keep signed URLs and private information out of public files. For collections retain this record with the project when authorized, otherwise include a compact owner-only summary for reuse.
-
-# Build an editable design
-
-Identify the end product, dimensions, buyer-editable fields, artwork to preserve and any related sizes. Infer sensible defaults from the brief and existing design. Ask only about missing decisions that materially change the result. State the chosen approach briefly and proceed without a routine concept approval step.
-
-Choose per layout in this order. Buyer controls take precedence over the product category.
-
-1. **Fully modular** when buyers need to move or replace individual motifs, recolor components, rearrange sections, or edit functional structure. Build planners, worksheets and flexible templates with native lines, grids, shapes, frames and text. Use separate illustration files for independent objects. A PNG has no underlying editable text or independent internal parts. For promised color editing, use graphics with verified color controls. Skip image generation where native elements cover the brief.
-2. **Artwork layer plus typography** when a continuous scene, painted border or intricate texture should stay intact and only the copy needs personalization. Create a single text-free composition at the target ratio with quiet space shaped around the actual copy. Place as a background or lock the art layer after checking the crop. A watercolor landscape wedding card is a good fit.
-3. **Asset-first by default** for everything else, especially illustrated cards, invitations and coordinated Etsy sets. Create reusable visual units such as a bear, a balloon cluster and corner foliage. Preserve natural overlaps within a unit. Reuse the identical files across the concept and final design. Keep each unit separately selectable.
-
-Combine approaches where needed, e.g. a continuous sky behind separately movable animals. For repairs preserve working layers and target the reported defects.
-
-## Prefer native composition
-
-Build the first proof in Canva with the real uploaded artwork. Position the background, reusable components and native text separately. Check frames, transparency, grouping and stack order. Lock only intended fixed layers. Check one complete layout before duplicating. Never use a flattened mockup as the editable product.
-
-Define a field map before assembly. Each independently customizable value should have its own native box. For example, keep date, time, venue, address, name and RSVP separate even when they look like a single paragraph. Group related boxes only if each remains easy to select. A single combined field is appropriate when the brief explicitly calls for editing it as a unit. Use guides, width and paragraph alignment so replacements grow in the intended direction.
-
-Use file import only for supplied documents, explicit requests or a concrete native assembly limitation. Explain the reason. After conversion, compare the layer list to the field map. Split merged fields, replace flattened text and resolve substituted fonts. Verify the physical size in the editor or actual export. A matching aspect ratio alone is insufficient.
-
-## Test personalization
-
-For template creation and release checks use a safe working version. For a targeted repair, limit testing to affected fields and layout. For every unique field, confirm text controls, make an independent sample change, check neighboring content, restore and verify. Try a long multiword name, two-line address, longer date and contact string where relevant. Exercise image replacements, repositioning and recoloring when promised. Check each distinct size and repeated layout for exceptions. Avoid relying on one successful name test.
-
-If content wraps poorly, first widen the box, separate fields, adjust spacing or move art. Preserve legibility and avoid silently shrinking type. Check spelling, calendar consistency and exact supplied details. Confirm the restored copy, alignment, artwork and page count after deselecting. Report the actual field map and any remaining limitations.
-
 # Prepare Etsy products
 
 - **Editable template** — Use a buyer-safe copy. For authorized template sharing, verify that the buyer receives a separate copy without edit access to the master. Use the Free and Pro audit guide. If requested, create a short access PDF with the verified template link, editing and download instructions. Test the exported link without exposing customer information. If template links are unavailable, report the limitation. Never substitute a shared editor link.
@@ -345,6 +447,8 @@ Use the first applicable result for editable Free products. A confirmed cost or 
 For authorized tests start from the exact delivered PDF or instructions. Use a separate confirmed Free workspace, open the actual buyer link, stop immediately if it opens the master for editing, and confirm the new copy has a different ID. Try each promised field and image replacement using fictional values, export each promised file type and inspect every page. Record which stage failed and the exact required workaround or paid step. Never buy anything, start trials or switch accounts silently. If no Free workspace is available, provide this checklist and record verification as pending. A script checking PDF links cannot simulate this test.
 
 # Verify and hand off
+
+For creative work give a short visual finding from the rendered proof and a separate functional status. Apply the visual critique guide before handoff. Include the actual build route, one decision or repair that mattered and any unverified result. Never treat a passing technical checklist as visual approval. A read-only critique can recommend a change without making it.
 
 Match the checks to the brief. A read-only scope always prevents changes, downloads, buyer copies and link creation. Report unchecked items. For organization alone return the change log or proposed mapping. For a single design use a short summary. State the reuse mode for new work, the delivery behavior and what was actually tested. Distinguish local demos from live Canva operations. Use a table for bundles or many problems. Omit irrelevant rows.
 
